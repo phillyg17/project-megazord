@@ -1,4 +1,4 @@
-# Project MEGAZORD
+# Project MEGAZORD - Phase 1
 
 Can a small change to Gemma 4 make it better at following instructions and fixing code?
 
