@@ -1,93 +1,125 @@
-# Project MEGAZORD · `STACK_A2` (`Gemma 4 E4B-IT` + Middle-Band Weight Transfer + Gated SwiGLU Branches)
+# Project MEGAZORD
 
-**Project MEGAZORD** investigates whether targeted weight-space surgery and lightweight architectural branches can measurably upgrade an open edge model (`google/gemma-4-E4B-it`, ~`4.5B` active text parameters) with minimal trainable parameters and strict, paired evaluation controls.
+Can a small change to Gemma 4 make it better at following instructions and fixing code?
 
-Our flagship model — **`STACK_A2` (`MEGAZORD-E4B-Stack`)** — combines:
-1. **Frozen `google/gemma-4-E4B-it` (BF16)** backbone (`42` decoder layers),
-2. **Exact Phase 3 Middle-Band Weight Transfer (`L14–27`)**: `226` active tensors from `nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16` in layers `14–27` ([exact tensor manifest](reports/phase3/selected.json)), and
-3. **`A2` Gated SwiGLU Specialist Branches**: two zero-initialized, sigmoid-routed width-768 SwiGLU residual branches attached after layers `16` and `24` (`11,801,600` FP32 parameters, `45 MB`, included in [`weights/STACK_A2.safetensors`](weights/STACK_A2.safetensors), SHA-256 `913fa68a9de5a7d5…`), trained for one deterministic epoch on `2,500` verified dual-teacher + anchor examples (`Cascade-3` + `Muse-Glimmer-1.5` + `E4B-IT`).
+MEGAZORD starts with **Gemma 4 E4B-IT**, copies weights from NVIDIA’s Nemotron 3.5 Bolt E4B into the middle of the model, then trains two small add-ons. We call the result **STACK_A2**. Only the add-ons need training.
 
----
+**What changed?** STACK_A2 followed every instruction on 150 of 300 IFBench prompts, up from 91 for Gemma. It also fixed 28 of 30 bugs in our development set, up from 22. Gemma still solved more standalone coding problems on both HumanEval and MBPP.
 
-## `STACK_A2` Benchmark Scorecard vs. Base & Similar Models
+[Try it on a Mac](#try-it-on-a-mac) · [Compare models](#published-scores) · [Explore the experiments](#how-it-works)
 
-All `STACK_A2` benchmarks below were evaluated in **BF16 greedy decoding** with **zero skipped items** and native **`enable_thinking=True`** (except `dev_repair-30`, which uses multi-turn tool-calling repair). External model numbers cite published model cards and technical reports (see [protocol caveats](#protocol-notes--honest-limitations)).
+## What we measured
 
-| Benchmark | **`STACK_A2` (Ours)** (`~4.5B` active) | `Gemma 4 E4B-IT` Base | `Nemotron 3.5 Bolt E4B` *(local)* | `Qwen 3.5-4B` *(published)* | `Ling 3.0 Tiny` *(1.3B active, pub.)* | `Qwen 3.5-9B` *(9.7B dense, pub.)* | `Gemma 4 12B-IT` *(12B dense, pub.)* |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| **`AIME 2026`** *(32K cap, 0 caps)* | **`50.0%`** (`15/30`) | `42.5%` *(pub.)* | — | `~26–35%+` | — | `~92.5%` | `77.5%` |
-| **`MATH-500`** *(8K cap, 12 caps)* | **`91.2%`** (`456/500`) | — | — | — | — | — | — |
-| **`LiveCodeBench v6`** *(454 std, 16K cap)* | **`54.6%`** (`248/454`) | `52.0%` *(pub.)* | — | `55.8%` | *lower tier* | `65.6%` | `72.0%` |
-| **`HumanEval-164`** *(8K cap, 0 caps)* | **`93.9%`** (`154/164`) | `96.3%` *(local B0)* | `81.7%*` *(no-think)* | `82.3–87.8%` | `~79.3%` *(HE+)* | `88.3–93.9%` | — |
-| **`MBPP-257`** *(8K cap, 0 caps)* | **`62.6%`** (`161/257`) | `65.4%` *(local B0)* | `58.0%` *(no-think)* | `~70%` | — | `~70–84%` | — |
-| **`IFEval-541`** *(4K cap, 1 cap)* | **`90.2%` S / `91.9%` L** | `87.8% S / 90.6% L` *(local)* | `91.3% S / 92.8% L*` | `89.8–91.5%` | — | `~91.5%` | `97.2%` |
-| **`IFBench-300`** *(4K cap, 2 caps)* | **`50.0%` S / `54.7%` L** | `30.3% S / 39.0% L` *(local)* | `60.7% S / 64.0% L*` | `~59–69%` | `~63.6%` | — | `74.0%` |
-| **`dev_repair-30`** *(multi-turn tools)* | **`93.3%`** (`28/30`) | `73.3%` (`22/30`) *(local)* | — | — | — | — | — |
+Each score is the percentage of tasks the model passed. **Transfer only** shows what happened when we copied the Bolt weights into Gemma before training the add-ons. **Full Bolt** is NVIDIA’s original model. A blank cell means we couldn’t verify a score for that test and setting.
 
-### Highlights
-- **Strong across-the-board upgrade over `Gemma 4 E4B-IT` in thinking mode:** **`+7.5 pp`** on `AIME 2026` (`50.0%` vs `42.5%` published), **`+2.6 pp`** on `LiveCodeBench v6` (`54.6%` vs `52.0%` published), **`+19.7 pp` strict / `+15.7 pp` loose** on `IFBench` (`p = 1.0e-12`), **`+2.4 pp` strict** on `IFEval`, and **`+20.0 pp`** on multi-turn agentic code repair (`93.3%` vs `73.3%`), while generating **`9–26%` fewer tokens** per answer.
-- **Difficulty breakdowns on new external suites** (full report in [`reports/phase4/ext_bench/STACK_A2_capability_report.md`](reports/phase4/ext_bench/STACK_A2_capability_report.md)):
-  - **`LiveCodeBench v6` (`2024-08-01..2025-05-01`, `454` problems):** Easy **`107/110` (`97.3%`)**, Medium **`95/141` (`67.4%`)**, Hard **`46/203` (`22.7%`)**; `2025` v6-only (`182` problems) **`95/182` (`52.2%`)**.
-  - **`MATH-500` (`500` problems, audited LaTeX/SymPy equivalence):** Level 1 **`97.7%`**, Level 2 **`96.7%`**, Level 3 **`97.1%`**, Level 4 **`90.6%`**, Level 5 **`81.3%`**.
-- **Competitive with `Qwen 3.5-4B` / `Ling 3.0 Tiny`:** Beats `Qwen 3.5-4B` on `AIME 2026` and `HumanEval`, matches it on `IFEval`, and lands within `1.2 pp` on `LiveCodeBench v6` (`54.6%` vs `55.8%`). Trails larger dense `Qwen 3.5-9B` (`9.7B` dense) on hard competitive coding and math, motivating our planned next step on **`Gemma 4 12B`**.
+| Test | STACK_A2 | Gemma 4 E4B-IT | Transfer only | Full Bolt |
+|---|---:|---:|---:|---:|
+| IFBench, strict | **50.0%** | 30.3% | 57.7% | 60.7% |
+| IFBench, loose | **54.7%** | 39.0% | 61.0% | 64.0% |
+| IFEval, strict | **90.2%** | 87.8% | 90.8% | 91.3% |
+| IFEval, loose | **91.9%** | 90.6% | 91.9% | 92.8% |
+| Multi-turn bug repair (30 tasks) | **93.3%** | 73.3% | 86.7% | |
+| HumanEval (164 tasks) | **93.9%** | 96.3% | | |
+| MBPP sanitized (257 tasks) | **62.6%** | 65.4% | | |
+| LiveCodeBench v6 (454 tasks) | **54.6%** | | | |
+| MATH-500 | **91.2%** | | | |
+| AIME 2026 (30 problems, 32K tokens) | **50.0%** | | | |
 
----
+On **IFBench** and **IFEval**, an answer must satisfy every instruction in the prompt. Strict scoring checks the original answer. Loose scoring allows small formatting changes.
 
-## Phase 4 · Controlled Architectural Surgery Study (`B0` vs. `C0` vs. `A1` vs. `A2` vs. `STACK`)
+The **transfer alone** scored highest among the Gemma variants on IFBench. Adding the two branches brought the repair count from 26 to 28, while the strict IFBench count fell from 173 to 150.
 
-To test whether architectural modifications actually beat parameter-matched LoRA (`~11.8M` FP32 trainable parameters, frozen BF16 base, exact `0.0` step-0 logit parity, identical 2,500-item training stream, seed `41219`), we evaluated all arms across **8 locked suites** under [`protocols/phase4_override_directive.md`](protocols/phase4_override_directive.md).
+The repair test lets the model use tools over several turns. The other rows use thinking mode, which gives the model room to reason before answering. We used greedy decoding, choosing the most likely next token at each step.
 
-| Arm | Intervention (`~11.8M` FP32 params) | `dev_single` (100) | `dev_repair` (30) | `repo` (12) | `MBPP` *(no-think)* | `HumanEval` *(no-think)* | `AIME` *(4K cap)* | `IFB-S / L` (300) | `IFE-S / L` (541) | MBPP Peak GB |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **`B0`** | Unmodified `E4B-IT` (MLX) | `74` | `22` | `5` | **`166`** | **`139`** | `8` | `91 / 117` | `475 / 490` | `15.09` |
-| **`B0_pt`** | Unmodified `E4B-IT` (L4 PT parity) | `76` | — | — | `165` | `139` | `10` | — | — | `16.22` |
-| **`L14_27`** | Bolt `L14–27` swap only | `73` | `26` | `4` | `152` | `135*` | **`11`** | `173* / 183*` | `491* / 497*` | `16.30` |
-| **`C0`** | Rank-16 LoRA (`180` matrices, L14–27) | `67` | **`29`** | **`6`** | `148` | `115` | `9` | `96 / 124` | `475 / 492` | `16.66` |
-| **`A1`** | Cross-Layer Depth Attention (`L0–13 → L14–27`) | `71` | `28` | `4` | `147` | `112` | **`11`** | **`107 / 128`** | `477 / 491` | `16.33` |
-| **`A2`** | **Gated SwiGLU Branches (`L16, L24`)** | **`74`** | `28` | `5` | `151` | `116` | `7` | `104 / 130` | `470 / 486` | **`16.01`** |
-| **`STACK_C0`** | Bolt `L14–27` + Rank-16 LoRA | `67` | **`29`** | `5` | `140` | `121` | `8` | **`153`** `/ 161` | **`491 / 500`** | `15.76` |
-| **`STACK_A2`** | **Bolt `L14–27` + Gated SwiGLU Branches** | `69` | `28` | `5` | `151` | `116` | `9` | `150 /` **`164`** | `488 / 497` | `16.10` |
+<details>
+<summary>See the counts, token limits and tests with thinking turned off</summary>
 
-### Key Scientific Findings (Exact Paired McNemar Tests)
-1. **`A2` beat parameter-matched Plain LoRA (`C0`) across BOTH backbones:**
-   - On **Bolt `L14–27`**, **`STACK_A2` beat `STACK_C0` by `+18 / -7` (`net +11`, `+4.28 pp`, 95% CI `[+0.39, +8.17]`, exact McNemar `p = 0.043`) on `MBPP-257`**, because `A2` left Bolt's swapped middle layers completely untouched (`151` vs `152`, `p = 1.0`) while LoRA directly overwrote Bolt's middle-band matrices (`152 → 140`, `-12`).
-   - On **clean `E4B-IT`**, `A2` beat `C0` on `dev_single` (`+7`), `MBPP` (`+3`), `HumanEval` (`+1`), and `IFBench` (`+8` strict / `+6` loose), stayed under the `≤15%` latency cap (`+13.3%` vs `A1`'s `+73.5%` failure) and `≤10%` VRAM cap (`-1.3%`), and tied unmodified `B0` on `dev_single` (`74/100`).
-2. **`A1` (Cross-Layer Depth Attention) showed a striking instruction-following / reasoning-conciseness signal:** On clean `E4B-IT`, `A1` gained **`+16` strict on `IFBench`** (`p = 0.014`) and hit **`11/30` on 4K-capped `AIME`** (slashing cutoffs from `17 → 7`), at the cost of `+73.5%` L4 decode latency on `MBPP`.
-3. **Formal Stage 2 Path A Verdict & Thinking-Mode Diagnosis:** Under the pre-registered Path A non-thinking `MBPP` gate (`≥ +8` net wins over `B0`), **no arm passed** because 1-epoch `batch=1`, constant `lr=1e-5` SFT on terse non-thinking code compressed non-thinking MBPP output length by **`-68%`** (`49.9k → 15.6–16.6k` tokens). Turning **`enable_thinking=True`** back on in [`reports/phase4/thinking_probe/summary.json`](reports/phase4/thinking_probe/summary.json) erased the statistically significant coding regression (`HumanEval` jumped `+38` from `116 → 154/164`, `p = 0.289` vs `B0`; `MBPP` jumped `+10` from `151 → 161/257`, `p = 0.265` vs `B0`).
+- **Instruction following.** With 4,096 tokens per answer, STACK_A2 passed 150 strict and 164 loose checks on 300 IFBench prompts. On 541 IFEval prompts it passed 488 strict and 497 loose. We used some IFBench prompts to choose the layers, so the full set includes examples used during development. See the [reserved 100-prompt comparison](reports/phase3/README.md) and [full results](reports/phase4/stage2/results.md).
+- **Writing code.** With 8,192 tokens, STACK_A2 passed 154 of 164 HumanEval tasks and 161 of 257 MBPP tasks. Gemma passed 158 and 168 respectively. See the [side-by-side run](reports/phase4/thinking_probe/summary.json).
+- **Competitive programming.** STACK_A2 solved [248 of 454 LiveCodeBench v6 problems](reports/phase4/ext_bench/STACK_A2-LCBv6.json) with 16,384 tokens per problem. It solved 107 of 110 easy, 95 of 141 medium and 46 of 203 hard problems.
+- **Math.** STACK_A2 solved [456 of 500 MATH problems](reports/phase4/ext_bench/STACK_A2-MATH500.json) with 8,192 tokens. Increasing the AIME 2026 limit from 4,096 to 32,768 tokens raised its score from 9 to [15 of 30](reports/phase4/ext_bench/STACK_A2-AIME32K-gen.json).
+- **Repair.** The 30 development tasks are separate from the 12 held-out NetworkX and SymPy tasks. STACK_A2 and Gemma each solved 5 of those 12. See the [evaluation records](reports/phase4/stage2/decision.json).
 
-Full paired statistical tables, bootstrap 95% CIs, resource ratios, and SHA-256 checksums:
-- [Stage 2 Complete Results](reports/phase4/stage2/results.md) · [Machine-Readable Audit (`decision.json`)](reports/phase4/stage2/decision.json) · [External Capability Report](reports/phase4/ext_bench/STACK_A2_capability_report.md) · [Thinking-ON Probe](reports/phase4/thinking_probe/summary.json)
+The original study used shorter answers for coding and a shorter reasoning budget for AIME.
 
----
+| Test | STACK_A2 | Gemma 4 E4B-IT | Transfer only | Full Bolt |
+|---|---:|---:|---:|---:|
+| HumanEval, thinking off (512 tokens) | 70.7% | 84.8% | 82.3% | 81.7% |
+| MBPP sanitized, thinking off (1,024 tokens) | 58.8% | 64.6% | 59.1% | 58.0% |
+| AIME 2026, thinking on (4,096 tokens) | 30.0% | 26.7% | 36.7% | 33.3% |
 
-## Earlier Phases (Weight-Space Transfer Discovery)
+We reused the [earlier HumanEval](reports/phase2/README.md) and [instruction-following](reports/phase3/gate.md) runs for some baselines. Hardware and batching varied across runs. The [study report](reports/phase4/stage2/results.md) lists the individual runs and paired statistical tests.
 
-- **Phase 1 · Weight Diff Localization ([`reports/phase1/`](reports/phase1/)):** Matched all `2,130` tensors (`7,996,157,418` BF16 values) across `Gemma 4 E4B`, `E4B-IT`, and `Nemotron 3.5 Bolt`. All `492` changed tensors between `E4B-IT` and `Bolt` live in the language decoder (vision & audio towers untouched); MLPs account for `84.1%` of squared weight change.
-  ![Relative change in MLP output weights from Gemma-IT to Bolt across 42 layers](reports/phase1/projections.png)
-- **Phase 2 · Reversible 4-Layer Transfer Controls ([`reports/phase2/README.md`](reports/phase2/README.md)):** Tested exact bit-reversible `down_proj` transfers in layers `19–22` vs `1–4` on `GPQA Diamond`, `HumanEval`, and `AIME 2026`.
-- **Phase 3 · Middle-Band Transfer Selection ([`reports/phase3/README.md`](reports/phase3/README.md)):** Screened 9 weight-transfer families on `IFBench`; transferring the full middle third (`layers 14–27`, `226` tensors, [`reports/phase3/selected.json`](reports/phase3/selected.json)) lifted `IFBench` by `+15–18 pp` (`p = 2.0e-10`) and `IFEval` by `+16` strict prompts (`p = 0.036`) while preserving `HumanEval` within `-4` (`p = 0.34`).
+</details>
 
----
+## Published scores
 
-## Quickstart · Chat With `STACK_A2` Locally (Apple Silicon MLX)
+These scores come from model developers and independent evaluations. Click a score to see its source. Different prompts, token limits, sampling methods and grading rules can change the results, so use this table for context. Blank cells mean we couldn’t verify a matching score.
 
-1. Download the two public base checkpoints into `models/it` (`google/gemma-4-E4B-it` at revision `4ecc2ba63bcac23ba4a767fc87025b1450f84c9c`) and `models/bolt` (`nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16` at revision `45cdd367821cb229f1484dfa665954f738f710dc`) — exact digests in [`checkpoints.json`](checkpoints.json).
-2. Run the interactive streaming terminal chat (automatically loads `weights/STACK_A2.safetensors` on top of the in-memory `L14–27` Bolt transfer):
+| Benchmark | Gemma 4 E4B-IT | Bolt E4B | Qwen3.5-4B | Ling 3.0 Tiny | Qwen3.5-9B | Gemma 4 12B-IT |
+|---|---:|---:|---:|---:|---:|---:|
+| IFBench | [44.0%][gemma] | [63.79%][bolt] | [59.2%][qwen] | [63.61%][ling] | [64.5%][qwen] | [74.0%][gemma] |
+| IFEval | [96.7%][gemma] | | [89.8%][qwen] | | [91.5%][qwen] | [97.2%][gemma] |
+| HumanEval | [93.9%][edgerock] | | [86.0%][edgerock] | [92.7%][edge0] | [87.2%][qwable] | |
+| MBPP sanitized (257 tasks) | | | | | [82.5%][qwable] | |
+| LiveCodeBench v6 | [52.0%][gemma] | | [55.8%][qwen] | | [65.6%][qwen] | [72.0%][gemma] |
+| MATH-500 | [88.2%][edgerock] | | [82.3%][occ4] | | [82.8%][occ9] | [96.4%][enggpt] |
+| AIME 2026 | [42.5%][gemma] | | [85.3%][occ4] | [73.3%][edge0] | [88.7%][occ9] | [77.5%][gemma] |
 
-```zsh
-PYTHONPATH=scripts python3 -B scripts/chat_megazord.py --model STACK_A2 --temp 0.6
+We used the developers’ figures where available. Independent evaluations fill gaps using the original models’ scores. For example, the Qwen math results are five-run averages from OCC AI’s **Base** columns. The instruction-following rows use each publisher’s reported metric. We excluded HumanEval+ and other MBPP splits because their tests differ.
+
+[gemma]: https://arxiv.org/pdf/2607.02770#page=5
+[bolt]: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16#benchmarks
+[qwen]: https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results
+[ling]: https://huggingface.co/inclusionAI/Ling-3.0-tiny
+[edge0]: https://huggingface.co/Edge0/Edge0-8B-A1B-preview#quality
+[edgerock]: https://huggingface.co/rockmatrix-ai/EdgeRock/blob/main/docs/results.md#growing-history-models
+[qwable]: https://huggingface.co/CRAAAAAAAAAA/Qwable3.5-9B#evaluation
+[occ4]: https://huggingface.co/occ-ai/Qwen3.5-4B-Unloop#benchmarks
+[occ9]: https://huggingface.co/occ-ai/Qwen3.5-9B-Unloop#benchmarks
+[enggpt]: https://www.eng.it/en/solutions/platforms/enggpt/enggpt2-1
+
+## Try it on a Mac
+
+We tested this setup on Apple Silicon with Python 3.11 and [oMLX 0.8.3](https://github.com/jundot/omlx/releases/tag/v0.8.3) in `/Applications`. You’ll also need the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/en/guides/cli) (`hf`) and about 32 GB of disk space for the two models. The [trained adapter](weights/STACK_A2.safetensors) is included in the repository.
+
+**1. Get the project.** If you already have a copy, open its folder in Terminal and skip this step.
+
+```sh
+git clone https://github.com/phillyg17/project-megazord.git
+cd project-megazord
 ```
 
-In-chat commands: `/think` (toggle thinking), `/show` (show/hide dimmed `[thinking]` trace), `/clear`, `/exit`. Pass `--model B0` to compare against unmodified `Gemma 4 E4B-IT`.
+**2. Download Gemma and Bolt.** Run these commands from the project folder. They use the versions listed in [checkpoints.json](checkpoints.json).
 
-### PyTorch / CUDA Usage
-A 1-to-1 PyTorch port with verified `0.0` max absolute logit difference against MLX is provided in [`scripts/colab_arch_torch.py`](scripts/colab_arch_torch.py) and [`scripts/colab_train_eval.py`](scripts/colab_train_eval.py).
+```sh
+hf download google/gemma-4-E4B-it \
+  --revision 4ecc2ba63bcac23ba4a767fc87025b1450f84c9c --local-dir models/it
+hf download nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 \
+  --revision 45cdd367821cb229f1484dfa665954f738f710dc --local-dir models/bolt
+```
 
----
+**3. Start chatting.** The first line selects the MLX libraries bundled with oMLX. The script combines the models in memory and leaves the downloaded files unchanged.
 
-## Protocol Notes & Honest Limitations
-- **Apples-to-apples vs. external cards:** All local comparisons between `B0`, `L14_27`, `C0`, `A1`, `A2`, `STACK_C0`, and `STACK_A2` use identical prompts, BF16 greedy decoding, and exact reference graders. External numbers (`Qwen 3.5-4B`, `Ling 3.0 Tiny`, `Qwen 3.5-9B`, `Gemma 4 12B-IT`, and published `Gemma 4 E4B-IT` `AIME`/`LiveCodeBench`) come from published technical reports and may differ in sampling or token budgets.
-- **`B0` reused baselines:** Per [`protocols/phase4_override_directive.md`](protocols/phase4_override_directive.md), `B0` `IFBench`, `IFEval`, and non-thinking `HumanEval` reuse archived Phase 3 batched runs; all thinking-ON coding comparisons (`HumanEval` `96.3%` vs `93.9%`, `MBPP` `65.4%` vs `62.6%`) were run identically side-by-side at `cap=8192`, `batch=48`.
-- **Workflow floor:** `AutomationBench Public 1.5` remains at the accepted `B0` `0.00%` floor; no business-workflow automation capability is claimed.
-- **Repository repair scope:** `repo-12` evaluates 12 extracted NetworkX/SymPy multi-turn repairs and is not a substitute for full SWE-bench Verified.
-- **License & base model terms:** Code and reports in this repository are research artifacts; base weights remain governed by Google's Gemma Terms of Use and NVIDIA's Nemotron model license.
+```sh
+PYTHONPATH=/Applications/oMLX.app/Contents/Resources/Python/framework-mlx-base/lib/python3.11/site-packages \
+  python3.11 -B scripts/chat_megazord.py --model STACK_A2 --temp 0.6
+```
+
+Use `/think` to toggle thinking, `/show` to show or hide the reasoning trace, `/clear` to reset the conversation and `/exit` to quit. To try the same prompt with unmodified Gemma, replace `STACK_A2` with `B0`. Use `--temp 0` for greedy decoding.
+
+## How it works
+
+1. **Start with Gemma.** We use the instruction-tuned [Gemma 4 E4B-IT](https://huggingface.co/google/gemma-4-E4B-it), which has 42 text decoder layers.
+2. **Copy the middle layers.** We replace [226 groups of weights](reports/phase3/selected.json) in layers 14 through 27 with their counterparts from [Nemotron 3.5 Bolt E4B][bolt]. This step requires no training.
+3. **Train two branches.** After layers 16 and 24, a small network learns how much to adjust the output for each token. We train only these [gated SwiGLU branches](scripts/phase4_arch.py) for one pass over 2,500 examples. Together they have [11,801,600 trainable parameters](reports/phase4/stage2/STACK_A2-training.json).
+
+### Did the new design beat the alternatives?
+
+With thinking off, STACK_A2 solved **151 of 257** MBPP problems. A similarly sized LoRA adapter on the same transferred model solved **140**. The transfer alone solved **152**, and unmodified Gemma solved **166**.
+
+The [study plan](protocols/phase4_override_directive.md) required at least eight additional MBPP solves over Gemma and a statistically significant improvement. No trained variant met that bar, so the study retained Gemma as the baseline.
+
+For the full experiment, follow the [weight analysis](reports/phase1/methods.md), [first layer swaps](reports/phase2/README.md), [layer selection](reports/phase3/README.md) and [final comparison](reports/phase4/stage2/results.md). The repository also includes the [PyTorch implementation](scripts/colab_arch_torch.py) and [CUDA training and evaluation script](scripts/colab_train_eval.py).
+
+See the model cards for the terms that apply to the original [Gemma](https://huggingface.co/google/gemma-4-E4B-it) and [Bolt](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16#licenseterms-of-use) weights.
