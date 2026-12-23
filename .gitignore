@@ -1,0 +1,9 @@
+models/
+__pycache__/
+*.pyc
+*.safetensors
+!weights/STACK_A2.safetensors
+*.part
+*.log
+.venv/
+.DS_Store

@@ -1,0 +1,257 @@
+{
+  "tasks_sha256": "64a5f0ffe1feda405f4c0323968e491dcf0f9a1a75a6bc667540eb1ac0cb1321",
+  "checker_sha256": "198fbe53211d016433bdb157e28a6eeb9b0666a91809cc712efabf6a54500638",
+  "tests": 163,
+  "rows": {
+    "longest_common_prefix": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "nth_permutation": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "doublestarmap": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "constrained_batches": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "join_mappings": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "matmul": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "unique_justseen": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "map_if": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "sort_together": {
+      "broken_failed": 4,
+      "restored_passed": true,
+      "valid": true
+    },
+    "substrings_indexes": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "filter_except": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "map_except": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "take": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "partitions": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "running_median": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "chunked_even": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "value_chain": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "duplicates_everseen": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "nth": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "filter_map": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "sliced": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "prepend": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "dft": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "classify_unique": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "is_sorted": {
+      "broken_failed": 4,
+      "restored_passed": true,
+      "valid": true
+    },
+    "substrings": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "multinomial": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "count_cycle": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "rlocate": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "dotproduct": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "intersperse": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "convolve": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "derangements": {
+      "broken_failed": 5,
+      "restored_passed": true,
+      "valid": true
+    },
+    "always_reversible": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "reshape": {
+      "broken_failed": 3,
+      "restored_passed": true,
+      "valid": true
+    },
+    "strictly_n": {
+      "broken_failed": 5,
+      "restored_passed": true,
+      "valid": true
+    },
+    "always_iterable": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "nth_combination": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "sieve": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "one": {
+      "broken_failed": 4,
+      "restored_passed": true,
+      "valid": true
+    },
+    "exactly_n": {
+      "broken_failed": 3,
+      "restored_passed": true,
+      "valid": true
+    },
+    "idft": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "combination_index": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "iterate": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "permutation_index": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "sliding_window": {
+      "broken_failed": 2,
+      "restored_passed": true,
+      "valid": true
+    },
+    "all_unique": {
+      "broken_failed": 3,
+      "restored_passed": true,
+      "valid": true
+    },
+    "split_when": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "flatten": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    },
+    "split_into": {
+      "broken_failed": 1,
+      "restored_passed": true,
+      "valid": true
+    }
+  }
+}

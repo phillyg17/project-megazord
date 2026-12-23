@@ -1,0 +1,276 @@
+{
+  "config": {
+    "arm": "it",
+    "limit": 65536,
+    "cap": 2048,
+    "temperature": 0,
+    "thinking": false,
+    "source": "9b9a820dec835bc7e30dd7a27a1b75fc1fff6be90252df6fdd5358993b8b3cbb",
+    "template": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5"
+  },
+  "meta": {
+    "timestamp": "2026-12-19T04:59:59.515035",
+    "model": "it",
+    "toolset": "api",
+    "domains": [
+      "sales",
+      "marketing",
+      "operations",
+      "support",
+      "finance",
+      "hr"
+    ],
+    "total_tasks": 30,
+    "duration_seconds": 9441.63703918457,
+    "benchmark_version": "1.5.0.1",
+    "api_interface_version": 2,
+    "reasoning_effort": null,
+    "max_steps": 50
+  },
+  "items": [
+    {
+      "task": "sales.zoom_stakeholder_mapping",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "sales.calendly_buffer_enforcement",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 4,
+      "tool_calls": 3,
+      "errors": false
+    },
+    {
+      "task": "sales.linkedin_targeted_outreach_campaign",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "sales.docusign_void_and_resend",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 41,
+      "tool_calls": 1,
+      "errors": false
+    },
+    {
+      "task": "sales.deal_review_preparation",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 45,
+      "tool_calls": 5,
+      "errors": false
+    },
+    {
+      "task": "marketing.competitive_feature",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 8,
+      "tool_calls": 7,
+      "errors": false
+    },
+    {
+      "task": "marketing.twitter_product_update_post",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 41,
+      "tool_calls": 1,
+      "errors": false
+    },
+    {
+      "task": "marketing.duplicate_lead_merge",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "errors": false
+    },
+    {
+      "task": "marketing.trello_content_pipeline_triage",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "marketing.loyalty_tier_review",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "errors": false
+    },
+    {
+      "task": "operations.sheets_monday_vendor_setup",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 5,
+      "tool_calls": 4,
+      "errors": false
+    },
+    {
+      "task": "operations.docusign_policy_ack",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 7,
+      "tool_calls": 6,
+      "errors": false
+    },
+    {
+      "task": "operations.canva_design_approval",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 10,
+      "tool_calls": 9,
+      "errors": false
+    },
+    {
+      "task": "operations.time_off_request_conflicts",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "operations.janitorial_service_quality_audit",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "support.helpscout_freshdesk_transfer",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "support.zendesk_sla_breach_escalation",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "support.reamaze_feedback_pipeline",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 7,
+      "tool_calls": 6,
+      "errors": false
+    },
+    {
+      "task": "support.hiver_priority_override",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 11,
+      "tool_calls": 10,
+      "errors": false
+    },
+    {
+      "task": "support.gorgias_returns_workflow",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "finance.budget_reallocation",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "finance.xero_bill_cap_v2",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "finance.vendor_onboard_conditional",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 7,
+      "tool_calls": 6,
+      "errors": false
+    },
+    {
+      "task": "finance.overdue_jigsaw_scope",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 7,
+      "tool_calls": 6,
+      "errors": false
+    },
+    {
+      "task": "finance.vendor_compliance_compound_scope",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "hr.offer_approval_chain",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 41,
+      "tool_calls": 1,
+      "errors": false
+    },
+    {
+      "task": "hr.goal_setting_cascade",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "hr.learning_compliance_report",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 6,
+      "tool_calls": 5,
+      "errors": false
+    },
+    {
+      "task": "hr.interview_panel_coordination",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    },
+    {
+      "task": "hr.shift_differential_audit",
+      "partial_credit": 0.0,
+      "task_completed_correctly": false,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "errors": false
+    }
+  ],
+  "partial_credit": 0.0,
+  "strict_count": 0,
+  "errors": 0,
+  "raw_sha256": "b1bd7a0e5322ee0d62e3b17e4720292c254ca0806186097192d7ebacf2b76c72"
+}

@@ -1,0 +1,72 @@
+{
+  "arm": "bolt",
+  "budget": 8192,
+  "input_tokens": 8128,
+  "reserved": 64,
+  "common_tokens": 8061,
+  "prefill_s": 11.599978208076209,
+  "total_s": 13.89427354093641,
+  "peak_mlx_gb": 15.552855278,
+  "items": [
+    {
+      "key": "10",
+      "token_positions": [
+        819
+      ],
+      "expected": [
+        "390192"
+      ],
+      "sha256": "897a44bd90a008fdbc6b8bed50dd9670bd674896705a66231e95b70b901d63ee",
+      "answer": "390192",
+      "output_tokens": 6,
+      "exact": true,
+      "ordered_codes": true
+    },
+    {
+      "key": "50",
+      "token_positions": [
+        4100
+      ],
+      "expected": [
+        "325701"
+      ],
+      "sha256": "95d606ba9072afdd5c55612924f94c7bd41b63c9c3a9325b00fcf5f39d968790",
+      "answer": "325701",
+      "output_tokens": 6,
+      "exact": true,
+      "ordered_codes": true
+    },
+    {
+      "key": "90",
+      "token_positions": [
+        7381
+      ],
+      "expected": [
+        "581590"
+      ],
+      "sha256": "a4da82942b404140cfd34bfbbc8e0fdbabc6d252c978f1f13afae81c788e73c2",
+      "answer": "581590",
+      "output_tokens": 6,
+      "exact": true,
+      "ordered_codes": true
+    },
+    {
+      "key": "90-10-50",
+      "token_positions": [
+        7381,
+        819,
+        4100
+      ],
+      "expected": [
+        "581590",
+        "390192",
+        "325701"
+      ],
+      "sha256": "0a00175396fef80d836a5fe32212db00221958342fdfb3e966e1fd652d8aa007",
+      "answer": "581590 390192 325701",
+      "output_tokens": 20,
+      "exact": true,
+      "ordered_codes": true
+    }
+  ]
+}

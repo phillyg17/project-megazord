@@ -1,0 +1,66 @@
+{
+  "context-it": {
+    "status": "verified",
+    "started": "2026-12-19T00:16:02-05:00",
+    "finished": "2026-12-19T00:23:37-05:00"
+  },
+  "graph-C0": {
+    "status": "verified",
+    "started": "2026-12-19T00:23:37-05:00",
+    "finished": "2026-12-19T00:23:55-05:00"
+  },
+  "graph-A1": {
+    "status": "verified",
+    "started": "2026-12-19T00:23:55-05:00",
+    "finished": "2026-12-19T00:24:11-05:00"
+  },
+  "graph-A2": {
+    "status": "verified",
+    "started": "2026-12-19T00:24:11-05:00",
+    "finished": "2026-12-19T00:24:26-05:00"
+  },
+  "context-layers14_27": {
+    "status": "verified",
+    "started": "2026-12-19T00:24:26-05:00",
+    "finished": "2026-12-19T00:38:16-05:00"
+  },
+  "context-bolt": {
+    "status": "verified",
+    "started": "2026-12-19T00:38:16-05:00",
+    "finished": "2026-12-19T00:40:57-05:00"
+  },
+  "pilot-cascade": {
+    "status": "verified",
+    "started": "2026-12-19T00:40:57-05:00",
+    "finished": "2026-12-19T00:49:09-05:00"
+  },
+  "pilot-muse": {
+    "status": "verified",
+    "started": "2026-12-19T00:49:09-05:00",
+    "finished": "2026-12-19T02:22:30-05:00"
+  },
+  "automation-it": {
+    "status": "verified",
+    "run_id": "bolt-thinking-v2",
+    "started": "2026-12-19T11:09:41-05:00",
+    "finished": "2026-12-19T12:48:17-05:00"
+  },
+  "automation-layers14_27": {
+    "status": "failed",
+    "run_id": "bolt-thinking-v2",
+    "engine": "mlx_lm.BatchGenerator",
+    "batch_started": "2026-12-19T13:50:46-05:00",
+    "started": "2026-12-19T12:48:17-05:00",
+    "error": "Command '['/opt/homebrew/bin/python3.11', '-B', '-u', 'scripts/phase4_batched.py', 'layers14_27']' returned non-zero exit status 1.",
+    "finished": "2026-12-19T14:15:41-05:00"
+  },
+  "automation-bolt": {
+    "status": "failed",
+    "run_id": "bolt-thinking-v2",
+    "engine": "mlx_lm.BatchGenerator",
+    "batch_started": "2026-12-19T14:15:41-05:00",
+    "started": "2026-12-19T14:15:41-05:00",
+    "error": "Command '['/opt/homebrew/bin/python3.11', '-B', '-u', 'scripts/phase4_batched.py', 'bolt']' returned non-zero exit status 1.",
+    "finished": "2026-12-19T15:07:01-05:00"
+  }
+}

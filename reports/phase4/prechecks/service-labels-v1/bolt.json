@@ -1,0 +1,20 @@
+{
+  "arm": "bolt",
+  "started": "2026-12-20T00:10:55-05:00",
+  "finished": "2026-12-20T00:35:22-05:00",
+  "variants": {
+    "original": {
+      "raw_sha256": "c29147e9b03575879b439c1795d16cd80511c10cc90cd32647461c5a1287add8",
+      "events_sha256": "2da69a5afbcae8e64a91a2fde2e0a3353aff4fee99516945803d9ceeed987756",
+      "issues": [],
+      "passes": 3
+    },
+    "labelled": {
+      "raw_sha256": "5bc8d3545ba8fcd582a4f8ef87916ff20bcf287f754b6fc4381c652d14ab7476",
+      "events_sha256": "12209fa40b3cd27aaa5a3cc2c10d88648f021fe03093c8e6ab34b437d28c5c72",
+      "issues": [],
+      "passes": 2
+    }
+  },
+  "plan_sha256": "a019a80b359f8a86792bd39d82656296d52b63ee765f80fedd8691a20fa63f0c"
+}

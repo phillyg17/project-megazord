@@ -1,0 +1,50 @@
+{
+  "run_id": "service-labels-v1",
+  "diagnostic_only": true,
+  "tasks": [
+    "simple.email_sf_contact_title_update",
+    "simple.email_hs_create_contact",
+    "simple.mailchimp_email_request",
+    "simple.gcal_product_review_from_email",
+    "simple.email_airtable_lead",
+    "simple.sheets_log_email_inquiry"
+  ],
+  "variants": [
+    "original",
+    "labelled"
+  ],
+  "arms": [
+    "it",
+    "layers14_27",
+    "bolt"
+  ],
+  "max_steps": 50,
+  "cap": 2048,
+  "temperature": 0,
+  "thinking": true,
+  "toolset": "api",
+  "concurrent_per_variant": 6,
+  "window": 65536,
+  "engine": "shared MLX batch, identical prompts deduplicated",
+  "difference": "Append connection_status to each api_search hit at render time",
+  "primary": "Paired change in strict task completion by model and task",
+  "secondary": [
+    "mean partial credit",
+    "401 fetches",
+    "tasks with 401",
+    "successful Gmail message reads",
+    "strict completion with successful source message read before destination write",
+    "tool calls",
+    "empty and capped turns"
+  ],
+  "tasks_sha256": "18d27a81d0abd97f56d88a41bb9ba2f246476fb17b2e6fb9646c20494db892f1",
+  "routes_sha256": "9c1e38e937977be3ab7244ff7f8d1893cf57f1cb86345e74cc2adbac90016647",
+  "sources": {
+    "service_labels.py": "6e966534d324f5dc443967175173d2b56b92e7fbfe57af14fecbab265df71314",
+    "phase4_services.py": "efd2d8b6ce4a3f2a3a217738ed900aba85455887d67d04b5ed974d7ff1ebd761",
+    "phase4_automation.py": "945179e7f809eb337cf8dad9ad513385ab3cd23de66b0e75225f806bd306dbb2",
+    "phase4_batched.py": "efb965aa3f6bf5f2803d688af625c76f6250aeafc298082970a3c817fcff69de",
+    "automation_local_client.py": "b70a3ab1d3dc1a323d08e398b2e2fcad77a614d72d3cf9d6c15b9095b1b3c075"
+  },
+  "template_sha256": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571"
+}

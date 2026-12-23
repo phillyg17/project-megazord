@@ -1,0 +1,82 @@
+{
+  "cascade": {
+    "repository": "philipg11/Nemotron-Labs-Cascade-3-30B-A3B-mlx-8Bit",
+    "revision": "78ac7b42344e306c803b915d18b7d833806882a2",
+    "path": "models/teachers/Nemotron-Cascade",
+    "quantization": "MLX affine 8-bit",
+    "files": {
+      "model-00001-of-00007.safetensors": {
+        "size": 5359226316,
+        "sha256": "d806fd439d7da0f83be981d52d027ac23d7da728f5f4dbae1f747859b494902c"
+      },
+      "model-00002-of-00007.safetensors": {
+        "size": 5046688726,
+        "sha256": "52772b59f5fee6fa8bd26ee503e762f4c81fc9a71ae97f121a5c6f869c804d33"
+      },
+      "model-00003-of-00007.safetensors": {
+        "size": 4963631598,
+        "sha256": "0ce6d8dd198694102194a35342e0f56496ad9999cba33dace13fa6520754cde0"
+      },
+      "model-00004-of-00007.safetensors": {
+        "size": 5051598289,
+        "sha256": "23c8ad5f7f71a3a487af8624a4b39e0d3f41c491b471a756eff62c6278bd1ee3"
+      },
+      "model-00005-of-00007.safetensors": {
+        "size": 4938766121,
+        "sha256": "babe1005974d7d5f907d01f7dcf643553c8c1d435f2e348f241602917a8a2882"
+      },
+      "model-00006-of-00007.safetensors": {
+        "size": 5026732862,
+        "sha256": "be7598907b4f3b80c760480324fe85dad8c6dd44ea68ae0e1618c1be6048c840"
+      },
+      "model-00007-of-00007.safetensors": {
+        "size": 3173319638,
+        "sha256": "6b0dae451a970be8edbb93ca260de0104cf6ebfe65cec0d299a91cf69d4835a0"
+      },
+      "tokenizer.json": {
+        "size": 17078326,
+        "sha256": "3e2ca77237bf38244493a2cc8259ee308923fe008459f886178a523b981f66f8"
+      },
+      "config.json": {
+        "size": 2170,
+        "sha256": "d5de09e45fa6f81e054466b04c81d0ea848f05911f0107b448d8cb5deae70f87"
+      },
+      "chat_template.jinja": {
+        "size": 10667,
+        "sha256": "4b82ee810198cef6707e07968e8c892b6083a65928246d6e8bf7d487134809ba"
+      },
+      "model.safetensors.index.json": {
+        "size": 65410,
+        "sha256": "14f9c8d6ff717ea35d64585e4f723544aa0964d7492c10dbf2e27a1ee29a87e5"
+      },
+      "tokenizer_config.json": {
+        "size": 402,
+        "sha256": "847a8435071d58797e4b312d2d946229de351f7c9abcd303b07608802d93e6df"
+      }
+    },
+    "mlx": "0.32.4",
+    "mlx_lm": "0.32.3.dev8+g0d4d3d04f",
+    "template_kwargs": {
+      "enable_thinking": true,
+      "truncate_history_thinking": true
+    }
+  },
+  "muse": {
+    "repository": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "2dd5a0f81302c37277e463196ef0f0fe71d331ee",
+    "path": "models/teachers/Muse-Glimmer-1.5-30B-UD-Q6_K_XL.gguf",
+    "quantization": "UD-Q6_K_XL",
+    "files": {
+      "Muse-Glimmer-1.5-30B-UD-Q6_K_XL.gguf": {
+        "size": 26245435936,
+        "sha256": "0ebdc4f468f57a18a26afb9bb1d62cef9afb8d98d88c2dc669a6632412606bfc"
+      }
+    },
+    "llama_cpp": "22089e2be17c78565b3a63f3d3a2285ff008f83e",
+    "template_sha256": "ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+    "requested_efforts": [
+      "high",
+      "xhigh"
+    ]
+  }
+}

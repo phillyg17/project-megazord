@@ -1,0 +1,14 @@
+{
+  "label": "STACK_A2",
+  "suite": "LCBv6",
+  "cap": 16384,
+  "batch": 32,
+  "n": 454,
+  "tokens": 3334590,
+  "avg_tokens": 7344.9118942731275,
+  "capped": 44,
+  "empty_stops": 0,
+  "run_seconds": 23702.511862874962,
+  "run_tok_s": 140.68508938172664,
+  "peak_GB": 37.504196892
+}

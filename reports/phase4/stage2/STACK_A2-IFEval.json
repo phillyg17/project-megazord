@@ -1,0 +1,2176 @@
+{
+  "grades": {
+    "IFEval-502": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-109": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-401": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-008": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-239": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-343": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-018": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-032": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-214": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-228": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-247": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-014": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-187": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-188": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-403": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-477": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-050": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-221": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-293": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-010": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-248": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-282": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-407": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-423": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-499": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-024": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-069": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-116": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-232": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-346": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-347": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-351": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-352": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-508": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-224": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-250": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-276": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-294": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-338": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-374": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-406": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-417": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-429": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-048": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-070": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-087": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-138": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-156": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-231": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-245": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-265": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-488": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-529": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-019": {
+      "prompt_strict": 1,
+      "prompt_loose": 0
+    },
+    "IFEval-200": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-205": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-266": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-326": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-331": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-349": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-372": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-392": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-469": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-511": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-017": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-023": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-031": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-075": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-119": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-122": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-131": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-185": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-243": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-290": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-317": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-465": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-503": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-016": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-078": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-142": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-186": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-328": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-371": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-046": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-218": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-264": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-283": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-303": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-332": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-357": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-411": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-466": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-498": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-013": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-030": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-105": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-190": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-196": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-244": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-255": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-280": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-355": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-360": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-361": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-386": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-441": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-091": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-246": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-298": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-322": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-323": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-389": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-513": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-041": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-063": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-071": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-090": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-164": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-198": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-251": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-268": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-274": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-387": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-404": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-415": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-473": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-029": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-149": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-180": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-257": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-278": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-333": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-336": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-375": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-409": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-500": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-095": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-100": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-165": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-168": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-203": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-230": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-259": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-314": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-396": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-493": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-035": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-040": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-159": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-183": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-207": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-277": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-304": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-327": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-348": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-350": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-383": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-474": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-497": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-510": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-524": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-527": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-015": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-026": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-038": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-053": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-065": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-084": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-117": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-118": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-123": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-146": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-225": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-311": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-379": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-391": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-424": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-432": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-443": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-467": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-471": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-517": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-012": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-036": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-043": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-045": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-103": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-129": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-139": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-167": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-189": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-195": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-201": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-229": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-295": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-301": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-340": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-463": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-464": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-011": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-076": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-098": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-160": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-162": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-269": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-456": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-538": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-001": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-052": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-107": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-121": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-126": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-128": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-157": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-161": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-163": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-172": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-179": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-262": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-308": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-376": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-399": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-416": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-422": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-431": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-489": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-504": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-512": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-514": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-532": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-539": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-002": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-049": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-081": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-097": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-113": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-120": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-192": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-204": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-292": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-345": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-380": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-382": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-384": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-420": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-505": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-515": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-004": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-114": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-206": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-209": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-253": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-260": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-309": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-312": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-368": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-444": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-519": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-540": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-058": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-085": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-099": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-137": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-143": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-174": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-181": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-211": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-329": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-356": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-395": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-457": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-461": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-521": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-526": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-533": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-147": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-238": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-378": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-385": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-438": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-459": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-485": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-006": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-061": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-233": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-254": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-288": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-320": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-390": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-394": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-427": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-475": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-020": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-037": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-263": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-291": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-335": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-364": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-439": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-454": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-009": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-021": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-169": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-267": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-334": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-397": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-412": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-530": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-007": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-047": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-051": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-285": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-300": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-434": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-487": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-491": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-520": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-534": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-025": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-044": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-080": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-088": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-132": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-302": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-313": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-337": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-419": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-426": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-492": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-494": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-112": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-136": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-150": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-202": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-208": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-273": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-315": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-319": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-354": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-367": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-388": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-478": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-486": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-495": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-518": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-093": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-096": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-182": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-216": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-240": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-252": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-256": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-272": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-279": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-307": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-341": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-342": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-373": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-428": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-535": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-060": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-104": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-176": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-213": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-442": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-470": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-482": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-536": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-034": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-067": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-083": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-106": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-135": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-145": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-151": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-234": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-310": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-318": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-369": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-496": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-074": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-125": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-127": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-242": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-506": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-086": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-101": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-212": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-305": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-433": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-141": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-152": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-472": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-056": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-062": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-102": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-193": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-215": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-400": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-425": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-437": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-451": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-064": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-366": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-408": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-410": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-449": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-453": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-458": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-094": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-130": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-199": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-405": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-153": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-460": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-479": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-154": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-261": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-440": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-452": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-462": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-111": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-166": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-284": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-359": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-381": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-483": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-531": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-537": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-039": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-057": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-155": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-241": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-270": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-353": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-362": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-421": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-481": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-092": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-158": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-316": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-414": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-445": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-077": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-178": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-418": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-275": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-339": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-370": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-079": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-235": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-237": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-271": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-430": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-468": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-027": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-124": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-173": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-306": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-363": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-110": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-144": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-171": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-217": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-297": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-509": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-525": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-324": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-059": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-133": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-134": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-197": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-223": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-068": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-148": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-227": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-286": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-435": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-507": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-042": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-219": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-450": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-480": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-484": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-033": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-066": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-258": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-476": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-005": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-222": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-413": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-501": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-210": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-365": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-436": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-446": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-082": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-447": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-490": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-003": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-054": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-226": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-236": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-344": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-523": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-115": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-194": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-000": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-028": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-170": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-299": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-522": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-330": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-516": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-249": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-321": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-455": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFEval-175": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-022": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-055": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-072": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-073": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-528": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-398": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-220": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-325": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-402": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-289": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-296": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFEval-448": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-140": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-191": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-377": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-177": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-281": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-287": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-089": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-393": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-108": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-184": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFEval-358": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    }
+  },
+  "sha256": "9142565aff1237de03b63269aa6cc7a8dc83cd41d1951ae2bff5d990d00dfd06",
+  "n": 541,
+  "seconds": 1246.8107027499937,
+  "tokens": 343365,
+  "tok_s": 275.3946523258635,
+  "peak_GB": 24.648385124,
+  "capped": 1,
+  "empty_stops": 0
+}

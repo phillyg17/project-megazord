@@ -1,0 +1,38 @@
+{
+  "all": {
+    "n": 50,
+    "seconds": 5584.977876501856,
+    "accepted": 38,
+    "accepted_per_hour": 24.494277869133565,
+    "retry_fraction": 0.1,
+    "calls": 102,
+    "translated": 102,
+    "patched": 38,
+    "replayed": 38,
+    "peak_server_rss_GB": 30.92594688
+  },
+  "high": {
+    "n": 25,
+    "seconds": 3127.439422167605,
+    "accepted": 17,
+    "accepted_per_hour": 19.568724358402676,
+    "retry_fraction": 0.04,
+    "calls": 49,
+    "translated": 49,
+    "patched": 17,
+    "replayed": 17,
+    "peak_server_rss_GB": 30.445060096
+  },
+  "xhigh": {
+    "n": 25,
+    "seconds": 2457.5384543342516,
+    "accepted": 21,
+    "accepted_per_hour": 30.762489134877068,
+    "retry_fraction": 0.16,
+    "calls": 53,
+    "translated": 53,
+    "patched": 21,
+    "replayed": 21,
+    "peak_server_rss_GB": 30.92594688
+  }
+}

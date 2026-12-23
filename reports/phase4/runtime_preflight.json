@@ -1,0 +1,126 @@
+{
+  "gguf": {
+    "project": "ggml-org/llama.cpp",
+    "release": "b13494",
+    "commit": "22089e2be17c78565b3a63f3d3a2285ff008f83e",
+    "archive_sha256": "053381b49aa55299ff5027523268c7b7f9ead1b5be71856a2ba221b5f4ee2318",
+    "metal_device": "Apple M1 Max",
+    "muse_header": {
+      "arch": "muse-glimmer",
+      "pre": "inkling2",
+      "template_sha256": "ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+      "file_type": 18
+    }
+  },
+  "mlx_lm": "0.32.3.dev8+g0d4d3d04f",
+  "cascade_candidates": [
+    {
+      "repository": "dsif2012/Nemotron-Labs-Cascade-3-30B-A3B-MLX-8bit",
+      "revision": "c7cbed1f3221571dab36a25f06aa5b7909cac033",
+      "expected_files": {
+        "model-00001-of-00007.safetensors": {
+          "size": 5359226128,
+          "sha256": "41cff778b56541547e6e5da3abcf5ba461f6af18f805315e80892a51a051e28f"
+        },
+        "model-00002-of-00007.safetensors": {
+          "size": 5046688624,
+          "sha256": "be0014f256f6ab3b576dc4a3e96a67eed5ab01f13f50e2d32eb6dc978045cdfc"
+        },
+        "model-00003-of-00007.safetensors": {
+          "size": 4963631562,
+          "sha256": "c373da416cd69e49933e6bfbcc210bd083eecc7c9cfc04532b2f0f7d0982e344"
+        },
+        "model-00004-of-00007.safetensors": {
+          "size": 5051598281,
+          "sha256": "e31e632aa201419c04e50d121349ea2c3c8683e121cfd8e8362a00e8ba3dd927"
+        },
+        "model-00005-of-00007.safetensors": {
+          "size": 4938766107,
+          "sha256": "225ef180922251c74d817f46146480e770a1b08011efb549e8be2f215f3445c3"
+        },
+        "model-00006-of-00007.safetensors": {
+          "size": 5026732818,
+          "sha256": "9e3e22ebcb14e0cc5eaf24b63496a4dd9d359a040d70b4018c68bfd2d2c6b480"
+        },
+        "model-00007-of-00007.safetensors": {
+          "size": 3173319646,
+          "sha256": "a2fd60e465ef7c3ca2d2a4945e169e2c1ae24b861358e1a8f10e3912b3ae4e1d"
+        },
+        "tokenizer.json": {
+          "size": 17078326,
+          "sha256": "3e2ca77237bf38244493a2cc8259ee308923fe008459f886178a523b981f66f8"
+        },
+        "config.json": {
+          "size": 2170,
+          "sha256": "d5de09e45fa6f81e054466b04c81d0ea848f05911f0107b448d8cb5deae70f87"
+        },
+        "chat_template.jinja": {
+          "size": 10667,
+          "sha256": "4b82ee810198cef6707e07968e8c892b6083a65928246d6e8bf7d487134809ba"
+        },
+        "model.safetensors.index.json": {
+          "size": 65410,
+          "sha256": "14f9c8d6ff717ea35d64585e4f723544aa0964d7492c10dbf2e27a1ee29a87e5"
+        },
+        "tokenizer_config.json": {
+          "size": 431,
+          "sha256": "2a52c8df497743a1f8ccd4b99e0b84548aae04a18df28f750b1cb04bcf75e996"
+        }
+      }
+    },
+    {
+      "repository": "philipg11/Nemotron-Labs-Cascade-3-30B-A3B-mlx-8Bit",
+      "revision": "78ac7b42344e306c803b915d18b7d833806882a2",
+      "expected_files": {
+        "model-00001-of-00007.safetensors": {
+          "size": 5359226316,
+          "sha256": "d806fd439d7da0f83be981d52d027ac23d7da728f5f4dbae1f747859b494902c"
+        },
+        "model-00002-of-00007.safetensors": {
+          "size": 5046688726,
+          "sha256": "52772b59f5fee6fa8bd26ee503e762f4c81fc9a71ae97f121a5c6f869c804d33"
+        },
+        "model-00003-of-00007.safetensors": {
+          "size": 4963631598,
+          "sha256": "0ce6d8dd198694102194a35342e0f56496ad9999cba33dace13fa6520754cde0"
+        },
+        "model-00004-of-00007.safetensors": {
+          "size": 5051598289,
+          "sha256": "23c8ad5f7f71a3a487af8624a4b39e0d3f41c491b471a756eff62c6278bd1ee3"
+        },
+        "model-00005-of-00007.safetensors": {
+          "size": 4938766121,
+          "sha256": "babe1005974d7d5f907d01f7dcf643553c8c1d435f2e348f241602917a8a2882"
+        },
+        "model-00006-of-00007.safetensors": {
+          "size": 5026732862,
+          "sha256": "be7598907b4f3b80c760480324fe85dad8c6dd44ea68ae0e1618c1be6048c840"
+        },
+        "model-00007-of-00007.safetensors": {
+          "size": 3173319638,
+          "sha256": "6b0dae451a970be8edbb93ca260de0104cf6ebfe65cec0d299a91cf69d4835a0"
+        },
+        "tokenizer.json": {
+          "size": 17078326,
+          "sha256": "3e2ca77237bf38244493a2cc8259ee308923fe008459f886178a523b981f66f8"
+        },
+        "config.json": {
+          "size": 2170,
+          "sha256": "d5de09e45fa6f81e054466b04c81d0ea848f05911f0107b448d8cb5deae70f87"
+        },
+        "chat_template.jinja": {
+          "size": 10667,
+          "sha256": "4b82ee810198cef6707e07968e8c892b6083a65928246d6e8bf7d487134809ba"
+        },
+        "model.safetensors.index.json": {
+          "size": 65410,
+          "sha256": "14f9c8d6ff717ea35d64585e4f723544aa0964d7492c10dbf2e27a1ee29a87e5"
+        },
+        "tokenizer_config.json": {
+          "size": 402,
+          "sha256": "847a8435071d58797e4b312d2d946229de351f7c9abcd303b07608802d93e6df"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "teacher": "cascade",
+  "server_ready_seconds": 1.576,
+  "max_tokens": 512,
+  "temperature": 0,
+  "checks": [
+    {
+      "test": "arithmetic",
+      "effort": "thinking",
+      "seconds": 8.344,
+      "input_tokens": 34,
+      "output_tokens": 127,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    },
+    {
+      "test": "call",
+      "effort": "thinking",
+      "seconds": 1.677,
+      "input_tokens": 301,
+      "output_tokens": 53,
+      "reasoning_present": true,
+      "finish": "tool_calls",
+      "passed": true
+    },
+    {
+      "test": "result",
+      "effort": "thinking",
+      "seconds": 0.986,
+      "input_tokens": 353,
+      "output_tokens": 36,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

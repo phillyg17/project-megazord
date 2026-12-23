@@ -1,0 +1,46 @@
+{
+  "arm": "A2",
+  "tokens": 2048,
+  "batch": 1,
+  "seed": 41219,
+  "optimizer": "AdamW",
+  "lr": 1e-05,
+  "weight_decay": 0.0,
+  "trainable": 11801600,
+  "prefill_max_diff": 0.0,
+  "cached_max_diff": 0.0,
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 6.105276458896697,
+      "peak_mlx_GB": 33.76377254,
+      "loss": 0.028078880161046982,
+      "max_abs_grad": {
+        "model.layers.16.branch.router": 0.0,
+        "model.layers.16.branch.gate": 0.0,
+        "model.layers.16.branch.up": 0.0,
+        "model.layers.16.branch.output": 0.02685546875,
+        "model.layers.24.branch.router": 0.0,
+        "model.layers.24.branch.gate": 0.0,
+        "model.layers.24.branch.up": 0.0,
+        "model.layers.24.branch.output": 0.003997802734375
+      }
+    },
+    {
+      "step": 2,
+      "seconds": 6.871566166868433,
+      "peak_mlx_GB": 33.905391676,
+      "loss": 0.02345462143421173,
+      "max_abs_grad": {
+        "model.layers.16.branch.router": 0.130859375,
+        "model.layers.16.branch.gate": 0.00185394287109375,
+        "model.layers.16.branch.up": 0.00168609619140625,
+        "model.layers.16.branch.output": 0.02685546875,
+        "model.layers.24.branch.router": 0.0235595703125,
+        "model.layers.24.branch.gate": 0.000431060791015625,
+        "model.layers.24.branch.up": 0.0004291534423828125,
+        "model.layers.24.branch.output": 0.0030670166015625
+      }
+    }
+  ]
+}

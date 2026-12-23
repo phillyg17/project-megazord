@@ -1,0 +1,112 @@
+{
+  "cap": 8192,
+  "batch": 48,
+  "models": {
+    "B0": {
+      "MBPP": {
+        "label": "B0",
+        "suite": "MBPP",
+        "thinking": true,
+        "cap": 8192,
+        "batch": 48,
+        "n": 257,
+        "passed": 168,
+        "pct": 65.36964980544747,
+        "tokens": 146854,
+        "avg_tokens": 571.4163424124514,
+        "seconds": 663.5063218749128,
+        "tok_s": 221.33021971068058,
+        "peak_GB": 21.714898032,
+        "capped": 0,
+        "empty_stops": 0,
+        "thought_count": 248
+      },
+      "HumanEval": {
+        "label": "B0",
+        "suite": "HumanEval",
+        "thinking": true,
+        "cap": 8192,
+        "batch": 48,
+        "n": 164,
+        "passed": 158,
+        "pct": 96.34146341463415,
+        "tokens": 192753,
+        "avg_tokens": 1175.3231707317073,
+        "seconds": 1463.6889528338797,
+        "tok_s": 131.68986458960885,
+        "peak_GB": 22.024946034,
+        "capped": 0,
+        "empty_stops": 0,
+        "thought_count": 164
+      }
+    },
+    "STACK_A2": {
+      "MBPP": {
+        "label": "STACK_A2",
+        "suite": "MBPP",
+        "thinking": true,
+        "cap": 8192,
+        "batch": 48,
+        "n": 257,
+        "passed": 161,
+        "pct": 62.64591439688716,
+        "tokens": 126701,
+        "avg_tokens": 493.0,
+        "seconds": 532.1696887079161,
+        "tok_s": 238.08383432664925,
+        "peak_GB": 20.148899993,
+        "capped": 0,
+        "empty_stops": 0,
+        "thought_count": 257
+      },
+      "HumanEval": {
+        "label": "STACK_A2",
+        "suite": "HumanEval",
+        "thinking": true,
+        "cap": 8192,
+        "batch": 48,
+        "n": 164,
+        "passed": 154,
+        "pct": 93.90243902439025,
+        "tokens": 176000,
+        "avg_tokens": 1073.1707317073171,
+        "seconds": 939.1763147918973,
+        "tok_s": 187.39825230686114,
+        "peak_GB": 22.137576622,
+        "capped": 0,
+        "empty_stops": 0,
+        "thought_count": 164
+      }
+    }
+  },
+  "paired": {
+    "MBPP": {
+      "STACK_A2-vs-B0": {
+        "n": 257,
+        "wins": 11,
+        "losses": 18,
+        "net": -7,
+        "delta_pp": -2.7237354085603114,
+        "p": 0.26493089646101,
+        "ci95": [
+          -7.003891050583658,
+          1.1673151750972763
+        ]
+      }
+    },
+    "HumanEval": {
+      "STACK_A2-vs-B0": {
+        "n": 164,
+        "wins": 2,
+        "losses": 6,
+        "net": -4,
+        "delta_pp": -2.4390243902439024,
+        "p": 0.2890625,
+        "ci95": [
+          -6.097560975609756,
+          0.6097560975609756
+        ]
+      }
+    }
+  }
+}

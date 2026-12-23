@@ -1,0 +1,462 @@
+{
+  "source": "more-itertools 10.8.0, vendored by setuptools",
+  "license": "MIT",
+  "files": {
+    "__init__.py": "e45ec4ff3a6819c1015bf4ffdd613459862df23fa0268748ba205c389c6b3aff",
+    "more.py": "98d3ca2aee5423b9512f8eb4be09b441309616218c542328b123f15527626e8b",
+    "recipes.py": "31afa4b813590c585a4036c82604669eb1bce96cdaba96cec94577bfc8dedf1c"
+  },
+  "split": "pilot only; exclude this entire package from training, dev, and held-out repair",
+  "tasks": [
+    {
+      "name": "longest_common_prefix",
+      "module": "more",
+      "line": 7,
+      "indent": 4,
+      "source_sha256": "5c765af295746be63b7704725ca772729e67335580872af217766539554db2ee",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "nth_permutation",
+      "module": "more",
+      "line": 23,
+      "indent": 8,
+      "source_sha256": "dffbc6aab975795765edeacc0582b6fc419acd5c2217333dcb8bb2060072bbf3",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "doublestarmap",
+      "module": "more",
+      "line": 15,
+      "indent": 8,
+      "source_sha256": "b218d507b91c92e1fcb670cc270fff4cd2442885cbc2bc7056ff20d964c566e4",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "constrained_batches",
+      "module": "more",
+      "line": 42,
+      "indent": 8,
+      "source_sha256": "099692e16bb3859a885fd86ef9d9df6d75fd79d0d699c378048c9ed3df2363f4",
+      "tests": 4,
+      "initial_failures": 2
+    },
+    {
+      "name": "join_mappings",
+      "module": "more",
+      "line": 13,
+      "indent": 12,
+      "source_sha256": "79b86035b0a0de402caa67f13b1e1202615e5fa63971bbf68ee92f9b7b189b67",
+      "tests": 3,
+      "initial_failures": 1
+    },
+    {
+      "name": "matmul",
+      "module": "recipes",
+      "line": 11,
+      "indent": 4,
+      "source_sha256": "8d7798da80471733fdd5c585865102ef0bf8f0484df8f942567fa4d8ed27008e",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "unique_justseen",
+      "module": "recipes",
+      "line": 10,
+      "indent": 8,
+      "source_sha256": "fcc3f49093b9dbf67eaf2b05904f0ee6edbad60e219a57ecd81bc58d122875cf",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "map_if",
+      "module": "more",
+      "line": 25,
+      "indent": 12,
+      "source_sha256": "09177159e398a2c82df6f518775ddcaf5365cef9f159641c113ea87062389c20",
+      "tests": 5,
+      "initial_failures": 1
+    },
+    {
+      "name": "sort_together",
+      "module": "more",
+      "line": 67,
+      "indent": 4,
+      "source_sha256": "4b23509b41220b207869f9b02f0a68c3be8850922b64fbaec86a77b313abd4e4",
+      "tests": 10,
+      "initial_failures": 4
+    },
+    {
+      "name": "substrings_indexes",
+      "module": "more",
+      "line": 26,
+      "indent": 4,
+      "source_sha256": "c51cafa5f8f8924667165c419da4589ad819a4975364867a2b8bc34c2d350374",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "filter_except",
+      "module": "more",
+      "line": 17,
+      "indent": 12,
+      "source_sha256": "f8af19a3b54602bec89d83e258e7b47a681221e38f781982758ab08985f05f7f",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "map_except",
+      "module": "more",
+      "line": 16,
+      "indent": 12,
+      "source_sha256": "f09e9f98fb4808f0a9baaa2811cbf9f78bea17be626baaf92da1a4f9b1353ee4",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "take",
+      "module": "recipes",
+      "line": 13,
+      "indent": 4,
+      "source_sha256": "0156fc9cc7252191d82f4e1c818fcf4294efc2c998fa98704de0b683fa2e067b",
+      "tests": 2,
+      "initial_failures": 2
+    },
+    {
+      "name": "partitions",
+      "module": "more",
+      "line": 15,
+      "indent": 4,
+      "source_sha256": "360dab988d1a8d46f1e5b59f2f25114800c6075875ccef02a1652bb10d2f494d",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "running_median",
+      "module": "recipes",
+      "line": 29,
+      "indent": 8,
+      "source_sha256": "c97ff10ee5eb387d2aec78eaf9bb68071796194415d1a7162bcc9eb469564abe",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "chunked_even",
+      "module": "more",
+      "line": 36,
+      "indent": 4,
+      "source_sha256": "b1bcfff740ea2dc6c70b81496d95889d6496d95f18734341af783036f71fcd77",
+      "tests": 4,
+      "initial_failures": 1
+    },
+    {
+      "name": "value_chain",
+      "module": "more",
+      "line": 26,
+      "indent": 12,
+      "source_sha256": "7ca7915e31f092709dcefbdcc7da626ef0af5cd6bcae014b6863a399c7eebea5",
+      "tests": 4,
+      "initial_failures": 1
+    },
+    {
+      "name": "duplicates_everseen",
+      "module": "more",
+      "line": 22,
+      "indent": 16,
+      "source_sha256": "652b5f05f3ea348addb67fd44af3c2cc693d5b6110e2a9815fa923f32c22aa95",
+      "tests": 2,
+      "initial_failures": 2
+    },
+    {
+      "name": "nth",
+      "module": "recipes",
+      "line": 10,
+      "indent": 4,
+      "source_sha256": "6f0eb4ca6f6acd7257f4093f1bd3c359484aac17185d4999c1eda82a5b06be18",
+      "tests": 3,
+      "initial_failures": 2
+    },
+    {
+      "name": "filter_map",
+      "module": "more",
+      "line": 11,
+      "indent": 12,
+      "source_sha256": "a49ebc11ce675e8c7f497193cfc258d678f9ff0b57c9662da52eb5b2293d43fd",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "sliced",
+      "module": "more",
+      "line": 31,
+      "indent": 8,
+      "source_sha256": "5719564e3abc9289d284331338608d3c2191f31c640519cb2ccfab8c17af238b",
+      "tests": 2,
+      "initial_failures": 2
+    },
+    {
+      "name": "prepend",
+      "module": "recipes",
+      "line": 12,
+      "indent": 4,
+      "source_sha256": "eaa6dd7c0b40612ca9e646601aecd11eef1952fd76092565b38a84d9706e51d3",
+      "tests": 3,
+      "initial_failures": 1
+    },
+    {
+      "name": "dft",
+      "module": "more",
+      "line": 20,
+      "indent": 8,
+      "source_sha256": "d07631b4e01ebeb6ef3a72be297e9b473ebe37bc16563bd6c2ec87ccff60794d",
+      "tests": 5,
+      "initial_failures": 1
+    },
+    {
+      "name": "classify_unique",
+      "module": "more",
+      "line": 30,
+      "indent": 8,
+      "source_sha256": "bba375d3cdb5a032600e8eb48318e72df4deba31fa341afa7585b1c7d5fd3be7",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "is_sorted",
+      "module": "more",
+      "line": 25,
+      "indent": 4,
+      "source_sha256": "12af8be4ddf1f04b122aac4d032190989553001e232c304ebc59718c57df495d",
+      "tests": 4,
+      "initial_failures": 4
+    },
+    {
+      "name": "substrings",
+      "module": "more",
+      "line": 23,
+      "indent": 12,
+      "source_sha256": "43c30fe01ec9a6ba0868ca31b59259e39c2097ede5fafb006d98aeb4e502234a",
+      "tests": 2,
+      "initial_failures": 2
+    },
+    {
+      "name": "multinomial",
+      "module": "recipes",
+      "line": 42,
+      "indent": 4,
+      "source_sha256": "356cc2d8169c2a39de7dd8b3afcf74f91c451e937a63601d4b2c82c8a0cdcef2",
+      "tests": 5,
+      "initial_failures": 1
+    },
+    {
+      "name": "count_cycle",
+      "module": "more",
+      "line": 12,
+      "indent": 4,
+      "source_sha256": "9987a90952743d30e694d41b98bdcd036fcd1c007ad58ca682db2100de3d9976",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "rlocate",
+      "module": "more",
+      "line": 40,
+      "indent": 4,
+      "source_sha256": "cb469945c5d4309400e99f201e97f4d59ecb815427d41d3eb78eb6782c9adeb9",
+      "tests": 7,
+      "initial_failures": 2
+    },
+    {
+      "name": "dotproduct",
+      "module": "recipes",
+      "line": 10,
+      "indent": 4,
+      "source_sha256": "61aece71d7578da196f6ff60bc32e2738d4e614f46fb305e6df8ec4e57cf2473",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "intersperse",
+      "module": "more",
+      "line": 22,
+      "indent": 8,
+      "source_sha256": "f8ec3619220cca1f5acfff8d25ce6ffd46c926aa31a436bb1613784352e1b2db",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "convolve",
+      "module": "recipes",
+      "line": 35,
+      "indent": 4,
+      "source_sha256": "84e27a1cd07ae8d620b5c640b8916047130b6f004c2090406922d0f986d62acf",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "derangements",
+      "module": "more",
+      "line": 54,
+      "indent": 4,
+      "source_sha256": "bd363ecf69c4c9e60c7da5cfb732f04a9f693e7881aa85b2fe905710eb44d732",
+      "tests": 7,
+      "initial_failures": 5
+    },
+    {
+      "name": "always_reversible",
+      "module": "more",
+      "line": 13,
+      "indent": 8,
+      "source_sha256": "14448b4c163d088fde30b165ad45048abf1d0a91209389ff594a546b6dc2a68d",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "reshape",
+      "module": "recipes",
+      "line": 38,
+      "indent": 4,
+      "source_sha256": "ef7a861d73ffee54d855df57371afc51fd66504c33623acd26862bed31826fc7",
+      "tests": 7,
+      "initial_failures": 3
+    },
+    {
+      "name": "strictly_n",
+      "module": "more",
+      "line": 59,
+      "indent": 4,
+      "source_sha256": "c0dc2a0817ad0c0a4d67054a7a4cdddeb9079ee19296bdcc1296fd837a494170",
+      "tests": 11,
+      "initial_failures": 5
+    },
+    {
+      "name": "always_iterable",
+      "module": "more",
+      "line": 42,
+      "indent": 8,
+      "source_sha256": "7a279acd46697939b43bc2d474afd0d505e9dd201163d7e063bd3d1f087dbc4d",
+      "tests": 13,
+      "initial_failures": 1
+    },
+    {
+      "name": "nth_combination",
+      "module": "recipes",
+      "line": 39,
+      "indent": 4,
+      "source_sha256": "6007b1422498163460c5a2eb23e8b3dcb9aeeaa8d6293a9144c0ed560413c58a",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "sieve",
+      "module": "recipes",
+      "line": 11,
+      "indent": 8,
+      "source_sha256": "62f5d7ff106e29d8c8e61d9c3bf7b2157663f6a471b8c053a6cec35d215b512f",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "one",
+      "module": "more",
+      "line": 44,
+      "indent": 4,
+      "source_sha256": "a032bec92fb8926e69a7c16ece64982df480cdfe290a9433d6395a798433a0ca",
+      "tests": 8,
+      "initial_failures": 4
+    },
+    {
+      "name": "exactly_n",
+      "module": "more",
+      "line": 15,
+      "indent": 4,
+      "source_sha256": "124c954a2e3842aa66846951cd335c841ab88e44ef92bea9655c5780227ea101",
+      "tests": 3,
+      "initial_failures": 3
+    },
+    {
+      "name": "idft",
+      "module": "more",
+      "line": 20,
+      "indent": 8,
+      "source_sha256": "21cd261d9ffa76ca30b1d2a400162acfbbb8a77ccf24878c38502ac8fa11bf98",
+      "tests": 4,
+      "initial_failures": 1
+    },
+    {
+      "name": "combination_index",
+      "module": "more",
+      "line": 36,
+      "indent": 8,
+      "source_sha256": "41f0743fdfce012416ef618b88dbc09616e009265afc20a239a9a97736fa51a2",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "iterate",
+      "module": "more",
+      "line": 17,
+      "indent": 12,
+      "source_sha256": "86d76dd6971bd5a1d09661ad91b53e83d79dba2eb4131c2f4be6848415e104d0",
+      "tests": 3,
+      "initial_failures": 2
+    },
+    {
+      "name": "permutation_index",
+      "module": "more",
+      "line": 14,
+      "indent": 4,
+      "source_sha256": "e1468492af5057207720af63848b98200341741d53cd9564c88c828fd9f4047e",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "sliding_window",
+      "module": "recipes",
+      "line": 16,
+      "indent": 8,
+      "source_sha256": "856ace3c4f91d7ad2ba87e2bf78be69a6584ae28ba54b3d180af3e47d8a64fe7",
+      "tests": 2,
+      "initial_failures": 2
+    },
+    {
+      "name": "all_unique",
+      "module": "more",
+      "line": 21,
+      "indent": 4,
+      "source_sha256": "810549cd7beaf23e36508697b3f129bb37eab05796eec22b7eed048456e2e7f0",
+      "tests": 3,
+      "initial_failures": 3
+    },
+    {
+      "name": "split_when",
+      "module": "more",
+      "line": 42,
+      "indent": 4,
+      "source_sha256": "ea59de8a01556e46dc277be65fb08c3761e61be602ad0dd7eb148deb1c2899a5",
+      "tests": 2,
+      "initial_failures": 1
+    },
+    {
+      "name": "flatten",
+      "module": "recipes",
+      "line": 9,
+      "indent": 4,
+      "source_sha256": "a2af81543a40c5271aaba86467bcb0a951c340b831286e64cb9d3e431ed7008d",
+      "tests": 1,
+      "initial_failures": 1
+    },
+    {
+      "name": "split_into",
+      "module": "more",
+      "line": 40,
+      "indent": 12,
+      "source_sha256": "f583d5335b2c1947669da8419ad71aa868f9b0e1cddd32e840a3302326f34397",
+      "tests": 4,
+      "initial_failures": 1
+    }
+  ]
+}

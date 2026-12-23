@@ -1,0 +1,103 @@
+{
+  "wall_seconds": 27229.0,
+  "within_retry_groups_seconds": 26579,
+  "one_token_requests": 480,
+  "groups": [
+    {
+      "prompt_tokens": 2609,
+      "attempts": 40,
+      "first": "Sat Dec 19 02:23:11 2026",
+      "last": "Sat Dec 19 02:59:40 2026",
+      "span_s": 2189,
+      "server_s": 131.66
+    },
+    {
+      "prompt_tokens": 4909,
+      "attempts": 40,
+      "first": "Sat Dec 19 02:59:50 2026",
+      "last": "Sat Dec 19 03:38:16 2026",
+      "span_s": 2306,
+      "server_s": 240.95
+    },
+    {
+      "prompt_tokens": 2281,
+      "attempts": 40,
+      "first": "Sat Dec 19 03:39:02 2026",
+      "last": "Sat Dec 19 04:15:21 2026",
+      "span_s": 2179,
+      "server_s": 116.91
+    },
+    {
+      "prompt_tokens": 2320,
+      "attempts": 40,
+      "first": "Sat Dec 19 04:22:59 2026",
+      "last": "Sat Dec 19 04:59:18 2026",
+      "span_s": 2179,
+      "server_s": 120.76
+    },
+    {
+      "prompt_tokens": 2609,
+      "attempts": 40,
+      "first": "Sat Dec 19 05:00:04 2026",
+      "last": "Sat Dec 19 05:36:39 2026",
+      "span_s": 2195,
+      "server_s": 134.07
+    },
+    {
+      "prompt_tokens": 4909,
+      "attempts": 40,
+      "first": "Sat Dec 19 05:36:49 2026",
+      "last": "Sat Dec 19 06:15:14 2026",
+      "span_s": 2305,
+      "server_s": 241.94
+    },
+    {
+      "prompt_tokens": 2281,
+      "attempts": 40,
+      "first": "Sat Dec 19 06:15:18 2026",
+      "last": "Sat Dec 19 06:51:39 2026",
+      "span_s": 2181,
+      "server_s": 117.38
+    },
+    {
+      "prompt_tokens": 2320,
+      "attempts": 40,
+      "first": "Sat Dec 19 06:51:47 2026",
+      "last": "Sat Dec 19 07:28:13 2026",
+      "span_s": 2186,
+      "server_s": 120.33
+    },
+    {
+      "prompt_tokens": 2609,
+      "attempts": 40,
+      "first": "Sat Dec 19 07:28:17 2026",
+      "last": "Sat Dec 19 08:04:51 2026",
+      "span_s": 2194,
+      "server_s": 133.94
+    },
+    {
+      "prompt_tokens": 4909,
+      "attempts": 40,
+      "first": "Sat Dec 19 08:05:01 2026",
+      "last": "Sat Dec 19 08:43:28 2026",
+      "span_s": 2307,
+      "server_s": 243.05
+    },
+    {
+      "prompt_tokens": 2281,
+      "attempts": 40,
+      "first": "Sat Dec 19 08:43:32 2026",
+      "last": "Sat Dec 19 09:19:49 2026",
+      "span_s": 2177,
+      "server_s": 118.64
+    },
+    {
+      "prompt_tokens": 2320,
+      "attempts": 40,
+      "first": "Sat Dec 19 09:19:57 2026",
+      "last": "Sat Dec 19 09:56:18 2026",
+      "span_s": 2181,
+      "server_s": 121.19
+    }
+  ]
+}

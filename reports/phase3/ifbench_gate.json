@@ -1,0 +1,69 @@
+{
+  "primary": "prompt_loose",
+  "models": {
+    "it": {
+      "count": 300,
+      "totals": {
+        "instructions": 344,
+        "prompt_strict": 91,
+        "instruction_strict": 118,
+        "prompt_loose": 117,
+        "instruction_loose": 148,
+        "input": 26562,
+        "output": 307458,
+        "capped": 2,
+        "empty": 2,
+        "thought": 298
+      },
+      "percentages": {
+        "prompt_strict": 30.333333333333332,
+        "instruction_strict": 34.30232558139535,
+        "prompt_loose": 39.0,
+        "instruction_loose": 43.02325581395349
+      }
+    },
+    "bolt": {
+      "count": 300,
+      "totals": {
+        "instructions": 344,
+        "prompt_strict": 182,
+        "instruction_strict": 218,
+        "prompt_loose": 192,
+        "instruction_loose": 228,
+        "input": 26562,
+        "output": 195759,
+        "capped": 1,
+        "empty": 1,
+        "thought": 297
+      },
+      "percentages": {
+        "prompt_strict": 60.666666666666664,
+        "instruction_strict": 63.372093023255815,
+        "prompt_loose": 64.0,
+        "instruction_loose": 66.27906976744185
+      }
+    }
+  },
+  "sources": {
+    "it": "2c4ee589a863b9f0602a7b2b9cdf4b28941ded0b01bdce424303e0bfb7832895",
+    "bolt": "68ded8d149e03dfd15e9f65c2d26bbcd1e76384b9f9b38c09b5fec4ca7dc2168"
+  },
+  "pairs": {
+    "prompt_strict": {
+      "wins": 97,
+      "losses": 6,
+      "net": 91,
+      "delta_pp": 30.333333333333332,
+      "exact_two_sided_p": 3.0015862863275967e-22
+    },
+    "prompt_loose": {
+      "wins": 83,
+      "losses": 8,
+      "net": 75,
+      "delta_pp": 25.0,
+      "exact_two_sided_p": 7.57684143871343e-17
+    }
+  },
+  "passed": true,
+  "n": 300
+}

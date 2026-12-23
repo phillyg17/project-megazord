@@ -1,0 +1,108 @@
+{
+  "base": {
+    "repo": "google/gemma-4-E4B",
+    "revision": "11b8250ef59eb3ebc5dae7b21144d7b84f2c06dd",
+    "files": {
+      "config.json": {
+        "bytes": 5105,
+        "git_blob": "080fd8d51bb6e846df168157c9d57b928a2a2687"
+      },
+      "generation_config.json": {
+        "bytes": 181,
+        "git_blob": "a07eb97486e34532ffd3cf64e44cba33af40127c"
+      },
+      "model.safetensors": {
+        "bytes": 15992595884,
+        "sha256": "43fb96cec3045b72852c787540300dc5b258634b7a025f7c80355ac0788b9651"
+      },
+      "processor_config.json": {
+        "bytes": 1689,
+        "git_blob": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+      },
+      "tokenizer.json": {
+        "bytes": 32156872,
+        "sha256": "7b512484de7440c449024ae8686cb8dbab12f2cf59bb53aaa89760cd6d86320a"
+      },
+      "tokenizer_config.json": {
+        "bytes": 881,
+        "git_blob": "54a4569882af13f7bf57fdf459f2db243ff29680"
+      }
+    }
+  },
+  "it": {
+    "repo": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "files": {
+      "chat_template.jinja": {
+        "bytes": 18569,
+        "git_blob": "fbe3b59b625cd1b8850ea592d4203df6ec04684b"
+      },
+      "config.json": {
+        "bytes": 5145,
+        "git_blob": "d68960fdcce766f2bfe41436325a8a483a74d125"
+      },
+      "generation_config.json": {
+        "bytes": 208,
+        "git_blob": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+      },
+      "model.safetensors": {
+        "bytes": 15992595884,
+        "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503"
+      },
+      "processor_config.json": {
+        "bytes": 1689,
+        "git_blob": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+      },
+      "tokenizer.json": {
+        "bytes": 32156428,
+        "sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc"
+      },
+      "tokenizer_config.json": {
+        "bytes": 3082,
+        "git_blob": "6068e357379d36f823c377e30efb101fa2c67fe4"
+      }
+    }
+  },
+  "bolt": {
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+    "revision": "45cdd367821cb229f1484dfa665954f738f710dc",
+    "files": {
+      "chat_template.jinja": {
+        "bytes": 20555,
+        "git_blob": "fb46975486e95751b21092e50f87c3944551a140"
+      },
+      "config.json": {
+        "bytes": 5144,
+        "git_blob": "5995d63328df28d8a550259760af58ec0df997bc"
+      },
+      "generation_config.json": {
+        "bytes": 208,
+        "git_blob": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+      },
+      "model-00001-of-00001.safetensors": {
+        "bytes": 15882494698,
+        "sha256": "15006dbbfc99dbde9cc3fb5742b08976837b6ddc9db05b1ceb8b223de8cfc520"
+      },
+      "model-frozen-shared-kv.safetensors": {
+        "bytes": 110118048,
+        "sha256": "32aaa38402af5a51c6d6b27aeb8a26d3e6964e5590330f0e7b2f546608da4023"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 217801,
+        "git_blob": "ee2521c3cecdebbeb104faae6a9d228521eaf11f"
+      },
+      "processor_config.json": {
+        "bytes": 1689,
+        "git_blob": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+      },
+      "tokenizer.json": {
+        "bytes": 32169626,
+        "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+      },
+      "tokenizer_config.json": {
+        "bytes": 24119,
+        "git_blob": "90099f455351c4b7160cee4ff9641aaa70fe8b10"
+      }
+    }
+  }
+}

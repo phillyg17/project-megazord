@@ -1,0 +1,1212 @@
+{
+  "grades": {
+    "IFBench-250": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-070": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-298": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-281": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-054": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-247": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-257": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-258": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-280": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-296": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-297": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-074": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-030": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-269": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-058": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-064": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-194": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-017": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-057": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-110": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-266": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-055": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-172": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-142": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-282": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-023": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-073": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-193": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-264": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-291": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-050": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-075": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-185": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-233": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-083": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-256": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-263": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-022": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-034": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-086": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-229": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-292": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-045": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-231": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-232": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-254": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-273": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-283": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-225": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-226": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-098": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-187": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-042": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-155": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-277": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-108": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-031": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-119": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-163": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-241": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-274": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-080": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-100": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-253": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-049": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-199": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-293": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-126": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-140": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-220": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-272": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-289": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-024": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-116": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-143": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-219": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-230": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-016": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-021": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-192": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-197": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-244": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-089": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-215": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-237": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-278": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-279": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-084": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-120": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-217": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-260": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-275": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-211": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-221": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-077": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-090": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-105": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-127": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-198": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-209": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-287": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-152": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-284": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-047": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-051": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-095": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-132": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-137": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-149": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-189": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-236": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-001": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-010": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-134": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-166": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-179": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-246": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-248": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-039": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-121": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-153": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-259": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-295": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-107": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-122": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-276": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-103": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-202": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-234": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-299": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-092": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-144": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-141": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-173": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-048": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-135": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-138": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-182": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-288": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-060": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-096": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-118": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-207": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-224": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-285": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-011": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-214": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-167": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-186": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-265": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-168": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-174": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-101": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-188": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-093": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-139": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-151": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-195": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-076": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-085": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-238": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-044": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-228": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-181": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-079": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-249": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-204": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-088": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-154": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-114": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-208": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-066": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-081": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-129": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-136": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-183": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-270": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-112": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-007": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-020": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-061": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-177": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-242": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-171": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-038": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-106": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-133": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-156": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-164": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-072": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-113": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-235": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-019": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-115": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-200": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-203": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-004": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-069": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-290": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-130": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-046": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-180": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-213": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-286": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-091": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-104": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-159": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-170": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-037": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-184": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-196": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-067": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-218": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-267": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-082": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-040": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-147": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-223": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-261": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-043": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-212": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-032": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-252": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-013": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-033": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-078": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-053": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-162": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-068": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-158": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-015": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-005": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-018": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-206": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-243": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-251": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-175": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-097": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-131": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-146": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-161": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-006": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-009": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-294": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-094": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-124": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-059": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-014": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-117": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-190": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-071": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-128": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-169": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-210": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-012": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-201": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-205": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-227": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-008": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-000": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-160": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-041": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-271": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-178": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-065": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-245": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-148": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-002": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-035": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-062": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-109": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-176": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-216": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-123": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-268": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-087": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-111": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-036": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-262": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-099": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-028": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-222": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-145": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-191": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-102": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-063": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-125": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-157": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-165": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-150": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-239": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-003": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    },
+    "IFBench-056": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-025": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-027": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-026": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-255": {
+      "prompt_strict": 0,
+      "prompt_loose": 1
+    },
+    "IFBench-029": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-052": {
+      "prompt_strict": 1,
+      "prompt_loose": 1
+    },
+    "IFBench-240": {
+      "prompt_strict": 0,
+      "prompt_loose": 0
+    }
+  },
+  "sha256": "fb2cbbab3a82f5d126a056e80f87f1a108c5702d8241d59da07e5df13079fdb0",
+  "n": 300,
+  "seconds": 4240.247018723996,
+  "tokens": 305766,
+  "tok_s": 72.11042155086832,
+  "peak_GB": 16.588081664,
+  "capped": 5,
+  "empty_stops": 0
+}

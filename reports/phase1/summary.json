@@ -1,0 +1,140 @@
+{
+  "revisions": {
+    "base": "11b8250ef59eb3ebc5dae7b21144d7b84f2c06dd",
+    "it": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "bolt": "45cdd367821cb229f1484dfa665954f738f710dc"
+  },
+  "base_to_it_config": {
+    "eos_token_id": [
+      null,
+      [
+        1,
+        106
+      ]
+    ]
+  },
+  "it_to_bolt_config": {
+    "text_config.max_position_embeddings": [
+      131072,
+      65536
+    ]
+  },
+  "identical_token_ids": 262144,
+  "identical_added_tokens": 24,
+  "tokenizer_sections_changed": [
+    [
+      "post_processor"
+    ],
+    [
+      "model"
+    ]
+  ],
+  "it_to_bolt_merges_added": 253,
+  "it_to_bolt_merges_removed": 0,
+  "retained_merges_same_order": true,
+  "generation_config_it_to_bolt": {},
+  "templates_sha256": {
+    "it": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5",
+    "bolt": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571"
+  },
+  "tensors": 2130,
+  "shared_kv_tensors": 54,
+  "unchanged_tensors": {
+    "g": 1496,
+    "n": 1638
+  },
+  "all": {
+    "n": 7996157418,
+    "g_changed": 7231579517,
+    "n_changed": 1685746985,
+    "both_changed": 1683640443,
+    "same_direction": 840654000,
+    "reverted": 2106464,
+    "a2": 213420419.87122348,
+    "b2": 214504458.34999928,
+    "c2": 214504457.26146117,
+    "g2": 1397282.5363875036,
+    "n2": 5.066385638673346,
+    "dot": -1.645132475702466,
+    "bn": -3.077461892384479,
+    "g_changed_frac": 0.9043818347949387,
+    "g_relative_l2": 0.08091408560120589,
+    "n_changed_frac": 0.21081963459164105,
+    "n_relative_l2": 0.00015368481561040323,
+    "delta_cosine": -0.000618314794538003,
+    "direction_agreement": 0.49930732152173657,
+    "n_parallel_fraction": 8.71466707687137e-09
+  },
+  "decoder_blocks": {
+    "n": 3945824554,
+    "g_changed": 3937221229,
+    "n_changed": 1387818141,
+    "both_changed": 1386024698,
+    "same_direction": 692115872,
+    "reverted": 1793477,
+    "a2": 191486039.7623614,
+    "b2": 192314357.16700596,
+    "c2": 192314356.0768724,
+    "g2": 819828.9112773876,
+    "n2": 4.503986062068042,
+    "dot": -1.2415327987959668,
+    "bn": -2.797059779404939,
+    "g_changed_frac": 0.997819638232197,
+    "g_relative_l2": 0.06543243104361567,
+    "n_changed_frac": 0.35171815725895045,
+    "n_relative_l2": 0.00015303566856273568,
+    "delta_cosine": -0.000646097504265784,
+    "direction_agreement": 0.499353202723376,
+    "n_parallel_fraction": 9.03222507268863e-09
+  },
+  "attention_types": {
+    "sliding_attention": {
+      "n": 3218279715,
+      "g_changed": 3211300022,
+      "n_changed": 1121116183,
+      "both_changed": 1119682343,
+      "same_direction": 559133547,
+      "reverted": 1434652,
+      "a2": 133549983.79860449,
+      "b2": 133996139.2543754,
+      "c2": 133996138.29743618,
+      "g2": 678943.3521300275,
+      "n2": 3.6446263011468822,
+      "dot": -0.9950135479860756,
+      "bn": -2.3007827768006845,
+      "g_changed_frac": 0.997831234815461,
+      "g_relative_l2": 0.07130087348729887,
+      "n_changed_frac": 0.34835883834913955,
+      "n_relative_l2": 0.0001649226709669474,
+      "delta_cosine": -0.0006325366898056878,
+      "direction_agreement": 0.49936801316514107,
+      "n_parallel_fraction": 1.0839417517421035e-08
+    },
+    "full_attention": {
+      "n": 727544839,
+      "g_changed": 725921207,
+      "n_changed": 266701958,
+      "both_changed": 266342355,
+      "same_direction": 132982325,
+      "reverted": 358825,
+      "a2": 57936055.96375694,
+      "b2": 58318217.912630476,
+      "c2": 58318217.77943624,
+      "g2": 140885.5591473598,
+      "n2": 0.8593597609211586,
+      "dot": -0.24651925080989073,
+      "bn": -0.4962770026042551,
+      "g_changed_frac": 0.9977683409833109,
+      "g_relative_l2": 0.04931269937967836,
+      "n_changed_frac": 0.3665780357490791,
+      "n_relative_l2": 0.00012139069137472426,
+      "delta_cosine": -0.0007084840738897779,
+      "direction_agreement": 0.4992909407893461,
+      "n_parallel_fraction": 4.914383481057868e-09
+    }
+  },
+  "layer_counts": {
+    "sliding_attention": 35,
+    "full_attention": 7
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "started": "2026-12-19T14:15:42-05:00",
+    "engine": "mlx_lm.BatchGenerator",
+    "width": 14,
+    "engine_sha256": "efb965aa3f6bf5f2803d688af625c76f6250aeafc298082970a3c817fcff69de",
+    "saved": {},
+    "prior_events": 0
+  }
+]

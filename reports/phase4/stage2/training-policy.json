@@ -1,0 +1,35 @@
+{
+  "stream": "f88eec62d0780d616b8c58f7039bc9ef02ee3a1247829e6bc6fe66503856c8b3",
+  "policy": {
+    "optimizer": "AdamW",
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "schedule": "constant",
+    "epochs": 1,
+    "checkpoint": "last",
+    "max_tokens": 2048,
+    "batch": 1,
+    "seed": 41219,
+    "selection": [
+      "development single passes",
+      "development repair passes",
+      "lower development latency per token",
+      "A1"
+    ],
+    "path": "A",
+    "vs_B0": 8,
+    "vs_C0": 6,
+    "alpha": 0.05,
+    "resource_workload": "MBPP"
+  },
+  "parameters": {
+    "C0": 11812864,
+    "A1": 11970560,
+    "A2": 11801600
+  }
+}

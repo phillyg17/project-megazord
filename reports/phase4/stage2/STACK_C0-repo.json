@@ -1,0 +1,22 @@
+{
+  "arm": "STACK_C0",
+  "group": "repo",
+  "passed": 5,
+  "total": 12,
+  "seconds": 97.06767095811665,
+  "grades": {
+    "networkx-00": false,
+    "networkx-01": false,
+    "networkx-02": false,
+    "networkx-03": true,
+    "networkx-04": false,
+    "networkx-05": false,
+    "sympy-00": true,
+    "sympy-01": true,
+    "sympy-02": true,
+    "sympy-03": false,
+    "sympy-04": true,
+    "sympy-05": false
+  },
+  "raw": "8da27100fc871cb8f66dbd5832e2d2c15449fe64d94d9663aaf7a88ed95fc89c"
+}

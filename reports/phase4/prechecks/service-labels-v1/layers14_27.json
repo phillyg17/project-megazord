@@ -1,0 +1,20 @@
+{
+  "arm": "layers14_27",
+  "started": "2026-12-19T23:47:00-05:00",
+  "finished": "2026-12-20T00:10:55-05:00",
+  "variants": {
+    "original": {
+      "raw_sha256": "5ad963c05df1bee8de2bf29e15cbab5fcdf6272f9cdb6c8d6444e14ba97af22a",
+      "events_sha256": "59620e4b13b8107695f1bd3697ad72cf5a5d2fadfc865d8a0052356acacc97f4",
+      "issues": [],
+      "passes": 3
+    },
+    "labelled": {
+      "raw_sha256": "6d38e27fa3f28bc54e0fe53a7b7aa68ea77c3dc628ec586e73770a99340b9844",
+      "events_sha256": "feb541e0077f962b6549f48c4e4cf166f8010c9379ebca81f910ad2b3585f5a0",
+      "issues": [],
+      "passes": 2
+    }
+  },
+  "plan_sha256": "a019a80b359f8a86792bd39d82656296d52b63ee765f80fedd8691a20fa63f0c"
+}

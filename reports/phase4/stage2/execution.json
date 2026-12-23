@@ -1,0 +1,13 @@
+{
+  "completed": [],
+  "job": "A \u00b7 scores complete",
+  "status": "paused",
+  "time": "2026-12-20T13:16:55-05:00",
+  "reason": "Requested pause before dataset generation",
+  "stopped_driver_state": {
+    "completed": [],
+    "job": "B \u00b7 grouped splits and overlap scan",
+    "status": "blocked",
+    "time": "2026-12-20T13:16:47-05:00"
+  }
+}

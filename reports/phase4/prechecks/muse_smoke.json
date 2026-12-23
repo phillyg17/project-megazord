@@ -1,0 +1,69 @@
+{
+  "teacher": "muse",
+  "server_ready_seconds": 11.603,
+  "max_tokens": 512,
+  "temperature": 0,
+  "checks": [
+    {
+      "test": "arithmetic",
+      "effort": "high",
+      "seconds": 13.815,
+      "input_tokens": 169,
+      "output_tokens": 107,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    },
+    {
+      "test": "call",
+      "effort": "high",
+      "seconds": 19.867,
+      "input_tokens": 685,
+      "output_tokens": 96,
+      "reasoning_present": true,
+      "finish": "tool_calls",
+      "passed": true
+    },
+    {
+      "test": "result",
+      "effort": "high",
+      "seconds": 9.981,
+      "input_tokens": 772,
+      "output_tokens": 65,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    },
+    {
+      "test": "arithmetic",
+      "effort": "xhigh",
+      "seconds": 18.377,
+      "input_tokens": 169,
+      "output_tokens": 108,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    },
+    {
+      "test": "call",
+      "effort": "xhigh",
+      "seconds": 21.336,
+      "input_tokens": 685,
+      "output_tokens": 96,
+      "reasoning_present": true,
+      "finish": "tool_calls",
+      "passed": true
+    },
+    {
+      "test": "result",
+      "effort": "xhigh",
+      "seconds": 8.47,
+      "input_tokens": 772,
+      "output_tokens": 51,
+      "reasoning_present": true,
+      "finish": "stop",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

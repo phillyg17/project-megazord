@@ -1,0 +1,137 @@
+{
+  "run_id": "bolt-thinking-v2",
+  "parser_sha256": "8806c0593a9ababb7f8617a2ffcb9c50f19a0cebdf659124691adba6e09c826c",
+  "diagnostic_only": true,
+  "source_sha256": "bd0bfd0a68666b4a523673d7afea8d95bae47339195f4197efd284cd3880a246",
+  "template_sha256": "eb6e372b1e1dbdb3782d3c264a292afb446df162d3afaed6a8d7052c570fb571",
+  "tokenizer_sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc",
+  "tools_sha256": "ec50fc3a613a2b8561a3bba32a1fc803eeaf8c0fed35c9ab05b85663fe7b894e",
+  "arms": {
+    "it": {
+      "control_first_turns_without_blank_types": 30,
+      "assistant_turns": 160,
+      "matched_prompts_with_two_blank_types": 160,
+      "stored_calls_round_tripped": 175,
+      "extra_log_entries": 0,
+      "empty": [
+        {
+          "task": "marketing.trello_content_pipeline_triage",
+          "turn": 6,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "support.helpscout_freshdesk_transfer",
+          "turn": 4,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        }
+      ],
+      "events_sha256": "4134e30df4b27b8acc9e7c35c1cd7a2a462357405b1225bdef953d455783b841"
+    },
+    "layers14_27": {
+      "control_first_turns_without_blank_types": 30,
+      "assistant_turns": 182,
+      "matched_prompts_with_two_blank_types": 182,
+      "stored_calls_round_tripped": 197,
+      "extra_log_entries": 0,
+      "empty": [
+        {
+          "task": "marketing.twitter_product_update_post",
+          "turn": 3,
+          "finish": "stop",
+          "stop_id": 1,
+          "reasoning_tokens": 729,
+          "unclosed": false
+        },
+        {
+          "task": "marketing.trello_content_pipeline_triage",
+          "turn": 6,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "support.helpscout_freshdesk_transfer",
+          "turn": 7,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "hr.learning_compliance_report",
+          "turn": 10,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        }
+      ],
+      "events_sha256": "afab4454bace4c11fe865f16de8c8ae75e110b3484f1b298c85f71f0857ecfb1"
+    },
+    "bolt": {
+      "control_first_turns_without_blank_types": 30,
+      "assistant_turns": 196,
+      "matched_prompts_with_two_blank_types": 196,
+      "stored_calls_round_tripped": 202,
+      "extra_log_entries": 0,
+      "empty": [
+        {
+          "task": "sales.calendly_buffer_enforcement",
+          "turn": 5,
+          "finish": "stop",
+          "stop_id": 1,
+          "reasoning_tokens": 833,
+          "unclosed": false
+        },
+        {
+          "task": "operations.docusign_policy_ack",
+          "turn": 11,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "support.helpscout_freshdesk_transfer",
+          "turn": 8,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "hr.offer_approval_chain",
+          "turn": 5,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "hr.learning_compliance_report",
+          "turn": 21,
+          "finish": "length",
+          "stop_id": null,
+          "reasoning_tokens": 2048,
+          "unclosed": true
+        },
+        {
+          "task": "hr.interview_panel_coordination",
+          "turn": 7,
+          "finish": "stop",
+          "stop_id": 1,
+          "reasoning_tokens": 847,
+          "unclosed": false
+        }
+      ],
+      "events_sha256": "e853b912ec5bc03b808d0955a21771d5018880b49655e760d9e640610f8cf33f"
+    }
+  }
+}

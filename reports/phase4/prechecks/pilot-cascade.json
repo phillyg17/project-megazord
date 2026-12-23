@@ -1,0 +1,26 @@
+{
+  "all": {
+    "n": 50,
+    "seconds": 473.7853625868447,
+    "accepted": 36,
+    "accepted_per_hour": 273.5415870435304,
+    "retry_fraction": 0.04,
+    "calls": 116,
+    "translated": 116,
+    "patched": 36,
+    "replayed": 36,
+    "peak_server_rss_GB": 33.919025152
+  },
+  "thinking": {
+    "n": 50,
+    "seconds": 473.7853625868447,
+    "accepted": 36,
+    "accepted_per_hour": 273.5415870435304,
+    "retry_fraction": 0.04,
+    "calls": 116,
+    "translated": 116,
+    "patched": 36,
+    "replayed": 36,
+    "peak_server_rss_GB": 33.919025152
+  }
+}

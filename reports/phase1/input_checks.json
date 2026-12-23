@@ -1,0 +1,76 @@
+{
+  "jinja": "3.1.6",
+  "tokenizers": "0.23.3",
+  "probes": [
+    {
+      "probe": "IFEval",
+      "thinking": false,
+      "count": 541,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "IFEval",
+      "thinking": true,
+      "count": 541,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "IFBench",
+      "thinking": false,
+      "count": 300,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "IFBench",
+      "thinking": true,
+      "count": 300,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "tool_only",
+      "thinking": false,
+      "count": 1,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "tool_only",
+      "thinking": true,
+      "count": 1,
+      "template_differences": 0,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 0
+    },
+    {
+      "probe": "tool_and_text",
+      "thinking": false,
+      "count": 1,
+      "template_differences": 1,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 1,
+      "it_tail": "<turn|>\n<|turn>model\n<|tool_call>call:lookup{id:4}<tool_call|><|tool_response>response:lookup{value:<|\"|>Paris<|\"|>}<tool_response|>I will look it up.<turn|>\n",
+      "bolt_tail": "<turn|>\n<|turn>model\nI will look it up.<|tool_call>call:lookup{id:4}<tool_call|><|tool_response>response:lookup{value:<|\"|>Paris<|\"|>}<tool_response|>"
+    },
+    {
+      "probe": "tool_and_text",
+      "thinking": true,
+      "count": 1,
+      "template_differences": 1,
+      "tokenizer_only_differences": 0,
+      "native_id_differences": 1,
+      "it_tail": "<turn|>\n<|turn>model\n<|tool_call>call:lookup{id:4}<tool_call|><|tool_response>response:lookup{value:<|\"|>Paris<|\"|>}<tool_response|>I will look it up.<turn|>\n<|channel>thought\n",
+      "bolt_tail": "<turn|>\n<|turn>model\nI will look it up.<|tool_call>call:lookup{id:4}<tool_call|><|tool_response>response:lookup{value:<|\"|>Paris<|\"|>}<tool_response|><|channel>thought\n"
+    }
+  ],
+  "IFEval_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+  "IFBench_sha256": "d2ada7da94a38cfe406351614c4e686846ed2da6d1b339db95fa5ead19554a4a"
+}

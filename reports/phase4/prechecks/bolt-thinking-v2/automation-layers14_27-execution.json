@@ -1,0 +1,28 @@
+[
+  {
+    "started": "2026-12-19T13:50:48-05:00",
+    "engine": "mlx_lm.BatchGenerator",
+    "width": 14,
+    "engine_sha256": "efb965aa3f6bf5f2803d688af625c76f6250aeafc298082970a3c817fcff69de",
+    "saved": {
+      "sales.zoom_stakeholder_mapping": 0.0,
+      "sales.calendly_buffer_enforcement": 0.0,
+      "sales.linkedin_targeted_outreach_campaign": 0.0,
+      "sales.docusign_void_and_resend": 0.0,
+      "sales.deal_review_preparation": 0.0,
+      "marketing.competitive_feature": 0.0,
+      "marketing.twitter_product_update_post": 0.0,
+      "marketing.duplicate_lead_merge": 0.0,
+      "marketing.trello_content_pipeline_triage": 0.0,
+      "marketing.loyalty_tier_review": 0.0,
+      "operations.sheets_monday_vendor_setup": 0.0,
+      "operations.docusign_policy_ack": 0.0,
+      "operations.canva_design_approval": 0.0,
+      "operations.time_off_request_conflicts": 0.0,
+      "operations.janitorial_service_quality_audit": 0.0,
+      "support.helpscout_freshdesk_transfer": 0.08333333333333333,
+      "support.zendesk_sla_breach_escalation": 0.0
+    },
+    "prior_events": 98
+  }
+]

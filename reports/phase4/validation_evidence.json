@@ -1,0 +1,100 @@
+{
+  "run_id": "bolt-thinking-v2",
+  "source_sha256": "9de42ca5f297d68ba1659b714526d9b28b0263e287e4de9390e134bd2a385942",
+  "protocol_sha256": "aec10929d985294db97d5dd491fb515e46c7f3e95e3d2160c5b958fab88190cd",
+  "public": {
+    "it": {
+      "verified": true,
+      "tasks": 30,
+      "serial": 30,
+      "batched": 0,
+      "replayed_scores": 30,
+      "empty_stops": 0,
+      "length_empty": 2,
+      "partial_credit": 0.0,
+      "strict_passes": 0,
+      "raw_sha256": "906e8cf00c846b923a57a559622db4344c0fa2ba6fb419d613f16259cfb47202"
+    },
+    "layers14_27": {
+      "verified": false,
+      "tasks": 30,
+      "serial": 17,
+      "batched": 13,
+      "replayed_scores": 30,
+      "empty_stops": 1,
+      "length_empty": 3,
+      "partial_credit": null,
+      "strict_passes": null,
+      "raw_sha256": "ba4a9e65a10fc6e8fe19995f823b2e766279d546596512e3daaa44c6f5a7553b"
+    },
+    "bolt": {
+      "verified": false,
+      "tasks": 30,
+      "serial": 0,
+      "batched": 30,
+      "replayed_scores": 30,
+      "empty_stops": 2,
+      "length_empty": 4,
+      "partial_credit": null,
+      "strict_passes": null,
+      "raw_sha256": "6317b01003d72f00d143ef9ece5286cbc2a8bde263aadf39bb972048321c5df3"
+    }
+  },
+  "failed_public_audits": [
+    "layers14_27",
+    "bolt"
+  ],
+  "ifbench_batch_sensitivity": {
+    "wins": 24,
+    "losses": 13,
+    "net": 11,
+    "delta_pp": 3.6666666666666665,
+    "exact_two_sided_p": 0.09887174959294498,
+    "original": 117,
+    "regrouped": 128,
+    "changed": 37
+  },
+  "human_eval_transfer": {
+    "wins": 3,
+    "losses": 7,
+    "net": -4,
+    "delta_pp": -2.4390243902439024,
+    "exact_two_sided_p": 0.34375
+  },
+  "graphs": {
+    "C0": {
+      "trainable": 11812864,
+      "parity_and_gradients": true,
+      "disposable_steps": 2
+    },
+    "A1": {
+      "trainable": 11970560,
+      "parity_and_gradients": true,
+      "disposable_steps": 2
+    },
+    "A2": {
+      "trainable": 11801600,
+      "parity_and_gradients": true,
+      "disposable_steps": 2
+    }
+  },
+  "pilots": {
+    "cascade": {
+      "attempts": 50,
+      "replayed": 36
+    },
+    "muse": {
+      "attempts": 50,
+      "replayed": 38
+    }
+  },
+  "diagnostic_pairs": {
+    "schema": 6,
+    "labels": 18
+  },
+  "dataset_manifest_present": false,
+  "required_mbpp_net_wins": {
+    "vs_base": 8,
+    "vs_lora": 6
+  }
+}

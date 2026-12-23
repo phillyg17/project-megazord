@@ -1,0 +1,123 @@
+{
+  "selected": "A2",
+  "dev": {
+    "B0": {
+      "single": {
+        "passed": 74,
+        "total": 100,
+        "tok_s": 145.40514157847815
+      },
+      "repair": {
+        "passed": 22,
+        "total": 30,
+        "seconds": 90.50423287507147
+      }
+    },
+    "B0_pt": {
+      "single": {
+        "passed": 76,
+        "total": 100,
+        "tok_s": 88.59990197664408
+      }
+    },
+    "L14_27": {
+      "single": {
+        "passed": 73,
+        "total": 100,
+        "tok_s": 85.60407482463381
+      },
+      "repair": {
+        "passed": 26,
+        "total": 30,
+        "seconds": 80.37054391694255
+      }
+    },
+    "C0": {
+      "single": {
+        "passed": 67,
+        "total": 100,
+        "tok_s": 127.85793824512652
+      },
+      "repair": {
+        "passed": 29,
+        "total": 30,
+        "seconds": 89.64872758300044
+      }
+    },
+    "A1": {
+      "single": {
+        "passed": 71,
+        "total": 100,
+        "tok_s": 74.09143755120564
+      },
+      "repair": {
+        "passed": 28,
+        "total": 30,
+        "seconds": 77.19254079181701
+      }
+    },
+    "A2": {
+      "single": {
+        "passed": 74,
+        "total": 100,
+        "tok_s": 111.10517530848404
+      },
+      "repair": {
+        "passed": 28,
+        "total": 30,
+        "seconds": 90.08038904215209
+      }
+    },
+    "STACK_C0": {
+      "single": {
+        "passed": 67,
+        "total": 100,
+        "tok_s": 68.68153769904312
+      },
+      "repair": {
+        "passed": 29,
+        "total": 30,
+        "seconds": 84.34697924996726
+      }
+    },
+    "STACK_A2": {
+      "single": {
+        "passed": 69,
+        "total": 100,
+        "tok_s": 111.62797107318232
+      },
+      "repair": {
+        "passed": 28,
+        "total": 30,
+        "seconds": 83.44454424991272
+      }
+    }
+  },
+  "policy": {
+    "optimizer": "AdamW",
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "schedule": "constant",
+    "epochs": 1,
+    "checkpoint": "last",
+    "max_tokens": 2048,
+    "batch": 1,
+    "seed": 41219,
+    "selection": [
+      "development single passes",
+      "development repair passes",
+      "lower development latency per token",
+      "A1"
+    ],
+    "path": "A",
+    "vs_B0": 8,
+    "vs_C0": 6,
+    "alpha": 0.05,
+    "resource_workload": "MBPP"
+  }
+}

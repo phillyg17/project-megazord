@@ -1,0 +1,212 @@
+[
+  {
+    "arm": "it",
+    "task": "sales.docusign_void_and_resend",
+    "prompt_sha256": "7ee5f3e08d0ad50d5c5c34f96153b9d5f5540e99663d2be992c6a484e026f420",
+    "one_token_requests": 120,
+    "cold": {
+      "tokens": 2609,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.29171,
+      "p_tool_call": 0.20049,
+      "p_end_turn": 0.00014
+    },
+    "incremental": {
+      "tokens": 2609,
+      "cached": 1104,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.3075,
+      "p_tool_call": 0.21134,
+      "p_end_turn": 0.00013
+    },
+    "structured": {
+      "tokens": 2790,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.37481,
+      "p_tool_call": 0.06513,
+      "p_end_turn": 0.00027
+    },
+    "thinking": {
+      "tokens": 2614,
+      "cached": 0,
+      "first_token": 818,
+      "stop": false,
+      "first_probability": 0.98498,
+      "p_tool_call": 0.0,
+      "p_end_turn": 0.0
+    }
+  },
+  {
+    "arm": "it",
+    "task": "sales.deal_review_preparation",
+    "prompt_sha256": "3bb1ed7f8f510077406b02544d19a429534ea0cbfa9050b7e9a5a4296a5e4600",
+    "one_token_requests": 120,
+    "cold": {
+      "tokens": 4909,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.30755,
+      "p_tool_call": 0.12821,
+      "p_end_turn": 0.00046
+    },
+    "incremental": {
+      "tokens": 4909,
+      "cached": 4832,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.29108,
+      "p_tool_call": 0.13749,
+      "p_end_turn": 0.00039
+    },
+    "structured": {
+      "tokens": 5427,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.3987,
+      "p_tool_call": 0.06928,
+      "p_end_turn": 0.00053
+    },
+    "thinking": {
+      "tokens": 4914,
+      "cached": 0,
+      "first_token": 818,
+      "stop": false,
+      "first_probability": 0.97115,
+      "p_tool_call": 0.0,
+      "p_end_turn": 0.0
+    }
+  },
+  {
+    "arm": "it",
+    "task": "marketing.twitter_product_update_post",
+    "prompt_sha256": "4e4010477685e34a721625a5c52af14baffb691505fcc2863b6ea060981e1e11",
+    "one_token_requests": 120,
+    "cold": {
+      "tokens": 2281,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.41544,
+      "p_tool_call": 0.04379,
+      "p_end_turn": 0.00019
+    },
+    "incremental": {
+      "tokens": 2281,
+      "cached": 870,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.42311,
+      "p_tool_call": 0.04459,
+      "p_end_turn": 0.00019
+    },
+    "structured": {
+      "tokens": 2418,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.65765,
+      "p_tool_call": 0.00828,
+      "p_end_turn": 0.00127
+    },
+    "thinking": {
+      "tokens": 2286,
+      "cached": 0,
+      "first_token": 818,
+      "stop": false,
+      "first_probability": 0.97774,
+      "p_tool_call": 0.0,
+      "p_end_turn": 0.0
+    }
+  },
+  {
+    "arm": "it",
+    "task": "hr.offer_approval_chain",
+    "prompt_sha256": "5798c3bc42580d27bfe7322ef8b6fc9621da548679ef3a0be91248b538170063",
+    "one_token_requests": 120,
+    "cold": {
+      "tokens": 2320,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.98129,
+      "p_tool_call": 0.01586,
+      "p_end_turn": 0.00026
+    },
+    "incremental": {
+      "tokens": 2320,
+      "cached": 1034,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.97403,
+      "p_tool_call": 0.02291,
+      "p_end_turn": 0.00029
+    },
+    "structured": {
+      "tokens": 2457,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.98915,
+      "p_tool_call": 0.0097,
+      "p_end_turn": 0.00012
+    },
+    "thinking": {
+      "tokens": 2325,
+      "cached": 0,
+      "first_token": 818,
+      "stop": false,
+      "first_probability": 0.95922,
+      "p_tool_call": 0.0,
+      "p_end_turn": 0.0
+    }
+  },
+  {
+    "arm": "layers14_27",
+    "task": "sales.calendly_buffer_enforcement",
+    "prompt_sha256": "c98ca53ed720dea8fd40dd0a7f5e3b1152b244e28dab27b81b9cb21b83901729",
+    "one_token_requests": 40,
+    "cold": {
+      "tokens": 3852,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.29221,
+      "p_tool_call": 0.03955,
+      "p_end_turn": 0.00064
+    },
+    "incremental": {
+      "tokens": 3852,
+      "cached": 3775,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.28236,
+      "p_tool_call": 0.0556,
+      "p_end_turn": 0.0007
+    },
+    "structured": {
+      "tokens": 4336,
+      "cached": 0,
+      "first_token": 1,
+      "stop": true,
+      "first_probability": 0.45268,
+      "p_tool_call": 0.27456,
+      "p_end_turn": 0.0006
+    },
+    "thinking": {
+      "tokens": 3857,
+      "cached": 0,
+      "first_token": 818,
+      "stop": false,
+      "first_probability": 0.96618,
+      "p_tool_call": 0.0,
+      "p_end_turn": 0.0
+    }
+  }
+]

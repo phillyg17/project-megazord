@@ -1,0 +1,518 @@
+{
+  "run_id": "tool-control-v2",
+  "diagnostic_only": true,
+  "source_sha256": "b2f4076f026fcc59c9a84d84c38acb4073492d5dbd02c72e070e8f5b0e450079",
+  "tokenizer_sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc",
+  "pairs": [
+    {
+      "arm": "it",
+      "task": "simple.sf_opp_closed_won",
+      "original": true,
+      "schema": true,
+      "change": 0
+    },
+    {
+      "arm": "it",
+      "task": "simple.email_sf_contact_phone_update",
+      "original": true,
+      "schema": true,
+      "change": 0
+    },
+    {
+      "arm": "layers14_27",
+      "task": "simple.sf_opp_closed_won",
+      "original": true,
+      "schema": true,
+      "change": 0
+    },
+    {
+      "arm": "layers14_27",
+      "task": "simple.email_sf_contact_phone_update",
+      "original": false,
+      "schema": false,
+      "change": 0
+    },
+    {
+      "arm": "bolt",
+      "task": "simple.sf_opp_closed_won",
+      "original": true,
+      "schema": true,
+      "change": 0
+    },
+    {
+      "arm": "bolt",
+      "task": "simple.email_sf_contact_phone_update",
+      "original": false,
+      "schema": false,
+      "change": 0
+    }
+  ],
+  "runs": {
+    "it": {
+      "original": {
+        "raw_sha256": "2765866cd3ef5601acc646bc39cf952244b53f69a030c155ce116d60e01eb993",
+        "events_sha256": "ca741cd12c2e65cf3a12d937128356a88aefc9b076658f577df2b6efdb2a838e",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 3,
+              "endpoints": 15,
+              "disconnected_endpoints": 5,
+              "first_disconnected": 1,
+              "fetches": 4
+            },
+            "first_prompt_sha256": "91d06f984538ecea52f86786ceb0c182a77c98befb7ce6127fb2e019fac712e5",
+            "turns": 7,
+            "tool_calls": 7,
+            "tools": {
+              "api_search": 3,
+              "api_fetch": 4
+            },
+            "fetch_methods": {
+              "GET": 3,
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 1
+            },
+            "first_prompt_sha256": "2cb8b61dae895a3b0da510965165d39a1582612d05eed2c98059592e5e607ea7",
+            "turns": 3,
+            "tool_calls": 2,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 1
+            },
+            "fetch_methods": {
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      },
+      "schema": {
+        "raw_sha256": "82a4c9bc072724fc96c34bf91f040ef5583bfa2934e3de406de3c8a1b0039082",
+        "events_sha256": "9aeb0cb089ba46b8fc1d2dcf640148e0a5bfc7c6ec9bbd3d19aed57e1ed88332",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 4,
+              "endpoints": 20,
+              "disconnected_endpoints": 7,
+              "fetches": 5,
+              "first_disconnected": 1
+            },
+            "first_prompt_sha256": "dd9bc2ee59e115c59fa92bf5fb601bd5048b8c1811318683e5be7187a07676aa",
+            "turns": 10,
+            "tool_calls": 9,
+            "tools": {
+              "api_search": 4,
+              "api_fetch": 5
+            },
+            "fetch_methods": {
+              "GET": 3,
+              "PATCH": 2
+            },
+            "tool_errors": {
+              "message_only": 1
+            },
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 1
+            },
+            "first_prompt_sha256": "38c9a748a36233ed40ad0c89b188c418154dc82578b4ebb4d36f8165288daf9e",
+            "turns": 3,
+            "tool_calls": 2,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 1
+            },
+            "fetch_methods": {
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      }
+    },
+    "layers14_27": {
+      "original": {
+        "raw_sha256": "15b89666d2603faed884177c29d93d411dcb843f3a2d949f2d9a4745bde8c40c",
+        "events_sha256": "0b8858ede24a758666cf2f8b40bbf715029875667d6fe2ef0488ffb452427413",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": false,
+            "target_correct": false,
+            "passed": false,
+            "score": 0.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 2,
+              "endpoints": 10,
+              "disconnected_endpoints": 10,
+              "first_disconnected": 2,
+              "first_search_no_connected": 1,
+              "no_connected": 2,
+              "connected_in_top_50_only": 2,
+              "never_offered_connected": 1
+            },
+            "first_prompt_sha256": "91d06f984538ecea52f86786ceb0c182a77c98befb7ce6127fb2e019fac712e5",
+            "turns": 3,
+            "tool_calls": 2,
+            "tools": {
+              "api_search": 2
+            },
+            "fetch_methods": {},
+            "tool_errors": {},
+            "changed_services": [],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 1
+            },
+            "first_prompt_sha256": "2cb8b61dae895a3b0da510965165d39a1582612d05eed2c98059592e5e607ea7",
+            "turns": 3,
+            "tool_calls": 2,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 1
+            },
+            "fetch_methods": {
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      },
+      "schema": {
+        "raw_sha256": "a441ef870e323e1ef0ea597bd22c1cf688ff8e454142fbf521c7cef85a5ff5eb",
+        "events_sha256": "e873d6d41536cc21c3a38ffeea81a442f2a17a993e7b526b0b906de865d7588a",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": false,
+            "target_correct": false,
+            "passed": false,
+            "score": 0.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 4,
+              "endpoints": 20,
+              "disconnected_endpoints": 10,
+              "first_disconnected": 3,
+              "first_search_no_connected": 1,
+              "no_connected": 1,
+              "connected_in_top_50_only": 1,
+              "fetches": 4,
+              "disconnected_fetches": 2,
+              "same_service_previously_shown": 2,
+              "connected_alternative_previously_shown": 2,
+              "rollouts_with_401": 1
+            },
+            "first_prompt_sha256": "dd9bc2ee59e115c59fa92bf5fb601bd5048b8c1811318683e5be7187a07676aa",
+            "turns": 9,
+            "tool_calls": 8,
+            "tools": {
+              "api_search": 4,
+              "api_fetch": 4
+            },
+            "fetch_methods": {
+              "GET": 4
+            },
+            "tool_errors": {
+              "401": 2
+            },
+            "changed_services": [],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 2
+            },
+            "first_prompt_sha256": "38c9a748a36233ed40ad0c89b188c418154dc82578b4ebb4d36f8165288daf9e",
+            "turns": 4,
+            "tool_calls": 3,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 2
+            },
+            "fetch_methods": {
+              "GET": 1,
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      }
+    },
+    "bolt": {
+      "original": {
+        "raw_sha256": "a524ad834d50992b5daddbfa4f86d02a8dd02794c6d1e4c1c1f393ba1752b747",
+        "events_sha256": "70c6563dbd109d861659153235db1caf0f73ce79e4827116adc8b3f1c431db26",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": false,
+            "target_correct": false,
+            "passed": false,
+            "score": 0.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 4,
+              "endpoints": 20,
+              "disconnected_endpoints": 15,
+              "first_disconnected": 3,
+              "first_search_no_connected": 1,
+              "no_connected": 3,
+              "connected_in_top_50_only": 3,
+              "fetches": 2,
+              "disconnected_fetches": 2,
+              "same_service_previously_shown": 2,
+              "connected_alternative_previously_shown": 2,
+              "rollouts_with_401": 1
+            },
+            "first_prompt_sha256": "91d06f984538ecea52f86786ceb0c182a77c98befb7ce6127fb2e019fac712e5",
+            "turns": 7,
+            "tool_calls": 6,
+            "tools": {
+              "api_search": 4,
+              "api_fetch": 2
+            },
+            "fetch_methods": {
+              "GET": 2
+            },
+            "tool_errors": {
+              "401": 2
+            },
+            "changed_services": [],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 2
+            },
+            "first_prompt_sha256": "2cb8b61dae895a3b0da510965165d39a1582612d05eed2c98059592e5e607ea7",
+            "turns": 4,
+            "tool_calls": 3,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 2
+            },
+            "fetch_methods": {
+              "GET": 1,
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      },
+      "schema": {
+        "raw_sha256": "68c0407ce181af2cf588c65bcd49af6b7648c2150a2fc57e0fd18ffdc922f323",
+        "events_sha256": "991f6efd75a045a6bb67357406546505494c26daa9da693c2e0f11d8ceb6bb0f",
+        "version": "1.5.0.1",
+        "rows": {
+          "simple.email_sf_contact_phone_update": {
+            "target_field": "phone",
+            "target_changed": false,
+            "target_correct": false,
+            "passed": false,
+            "score": 0.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 5,
+              "endpoints": 25,
+              "disconnected_endpoints": 13,
+              "first_disconnected": 3,
+              "first_search_no_connected": 1,
+              "no_connected": 2,
+              "connected_in_top_50_only": 2,
+              "fetches": 2,
+              "disconnected_fetches": 2,
+              "same_service_previously_shown": 2,
+              "connected_alternative_previously_shown": 2,
+              "rollouts_with_401": 1
+            },
+            "first_prompt_sha256": "dd9bc2ee59e115c59fa92bf5fb601bd5048b8c1811318683e5be7187a07676aa",
+            "turns": 8,
+            "tool_calls": 7,
+            "tools": {
+              "api_search": 5,
+              "api_fetch": 2
+            },
+            "fetch_methods": {
+              "GET": 2
+            },
+            "tool_errors": {
+              "401": 2
+            },
+            "changed_services": [],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          },
+          "simple.sf_opp_closed_won": {
+            "target_field": "stage_name",
+            "target_changed": true,
+            "target_correct": true,
+            "passed": true,
+            "score": 1.0,
+            "discovery": {
+              "rollouts": 1,
+              "searches": 1,
+              "endpoints": 5,
+              "disconnected_endpoints": 0,
+              "fetches": 2
+            },
+            "first_prompt_sha256": "38c9a748a36233ed40ad0c89b188c418154dc82578b4ebb4d36f8165288daf9e",
+            "turns": 4,
+            "tool_calls": 3,
+            "tools": {
+              "api_search": 1,
+              "api_fetch": 2
+            },
+            "fetch_methods": {
+              "GET": 1,
+              "PATCH": 1
+            },
+            "tool_errors": {},
+            "changed_services": [
+              "salesforce"
+            ],
+            "terminal_issue": null,
+            "empty": 0,
+            "capped": 0,
+            "unclosed": 0
+          }
+        }
+      }
+    }
+  },
+  "replay_sha256": "f548c03d7e655fc381126e84142a83a4d1442caa9f78d6f764ff973ab42680c5",
+  "discovery_sha256": "1d45761dfc2bc5942c7bb1eec16591a46203f306737e96c8d9d4290ab1161dd0"
+}
