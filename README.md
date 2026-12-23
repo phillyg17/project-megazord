@@ -6,7 +6,7 @@ MEGAZORD starts with **Gemma 4 E4B-IT**, copies weights from NVIDIA’s Nemotron
 
 **What changed?** STACK_A2 followed every instruction on 150 of 300 IFBench prompts, up from 91 for Gemma. It also fixed 28 of 30 bugs in our development set, up from 22. Gemma still solved more standalone coding problems on both HumanEval and MBPP.
 
-[Try it on a Mac](#try-it-on-a-mac) · [Compare models](#published-scores) · [Explore the experiments](#how-it-works)
+[Try it on a Mac](#try-it-on-a-mac) · [Compare models](#model-comparison) · [Explore the experiments](#how-it-works)
 
 ## What we measured
 
@@ -52,22 +52,29 @@ We reused the [earlier HumanEval](reports/phase2/README.md) and [instruction-fol
 
 </details>
 
-## Published scores
+## Model comparison
 
-These scores come from model developers and independent evaluations. Click a score to see its source. Different prompts, token limits, sampling methods and grading rules can change the results, so use this table for context. Blank cells mean we couldn’t verify a matching score.
+**STACK_A2** shows our results with thinking enabled. The other columns show published scores. Prompts, token limits and grading rules vary across sources. For a direct comparison with Gemma under the same settings, see [what we measured](#what-we-measured).
 
-| Benchmark | Gemma 4 E4B-IT | Bolt E4B | Qwen3.5-4B | Ling 3.0 Tiny | Qwen3.5-9B | Gemma 4 12B-IT |
-|---|---:|---:|---:|---:|---:|---:|
-| IFBench | [44.0%][gemma] | [63.79%][bolt] | [59.2%][qwen] | [63.61%][ling] | [64.5%][qwen] | [74.0%][gemma] |
-| IFEval | [96.7%][gemma] | | [89.8%][qwen] | | [91.5%][qwen] | [97.2%][gemma] |
-| HumanEval | [93.9%][edgerock] | | [86.0%][edgerock] | [92.7%][edge0] | [87.2%][qwable] | |
-| MBPP sanitized (257 tasks) | | | | | [82.5%][qwable] | |
-| LiveCodeBench v6 | [52.0%][gemma] | | [55.8%][qwen] | | [65.6%][qwen] | [72.0%][gemma] |
-| MATH-500 | [88.2%][edgerock] | | [82.3%][occ4] | | [82.8%][occ9] | [96.4%][enggpt] |
-| AIME 2026 | [42.5%][gemma] | | [85.3%][occ4] | [73.3%][edge0] | [88.7%][occ9] | [77.5%][gemma] |
+Click any score to see its source. Blank cells mean we couldn’t verify a matching score.
+
+| Benchmark | STACK_A2 (ours) | Gemma 4 E4B-IT | Bolt E4B | Qwen3.5-4B | Ling 3.0 Tiny | Qwen3.5-9B | Gemma 4 12B-IT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| IFBench | **[50.0%][stack-if]** strict<br>**[54.7%][stack-if]** loose | [44.0%][gemma] | [63.79%][bolt] | [59.2%][qwen] | [63.61%][ling] | [64.5%][qwen] | [74.0%][gemma] |
+| IFEval | **[90.2%][stack-if]** strict<br>**[91.9%][stack-if]** loose | [96.7%][gemma] | | [89.8%][qwen] | | [91.5%][qwen] | [97.2%][gemma] |
+| HumanEval | **[93.9%][stack-code]** | [93.9%][edgerock] | | [86.0%][edgerock] | [92.7%][edge0] | [87.2%][qwable] | |
+| MBPP sanitized (257 tasks) | **[62.6%][stack-code]** | | | | | [82.5%][qwable] | |
+| LiveCodeBench v6 | **[54.6%][stack-lcb]** | [52.0%][gemma] | | [55.8%][qwen] | | [65.6%][qwen] | [72.0%][gemma] |
+| MATH-500 | **[91.2%][stack-math]** | [88.2%][edgerock] | | [82.3%][occ4] | | [82.8%][occ9] | [96.4%][enggpt] |
+| AIME 2026 | **[50.0%][stack-aime]** | [42.5%][gemma] | | [85.3%][occ4] | [73.3%][edge0] | [88.7%][occ9] | [77.5%][gemma] |
 
 We used the developers’ figures where available. Independent evaluations fill gaps using the original models’ scores. For example, the Qwen math results are five-run averages from OCC AI’s **Base** columns. The instruction-following rows use each publisher’s reported metric. We excluded HumanEval+ and other MBPP splits because their tests differ.
 
+[stack-if]: reports/phase4/stage2/results.md
+[stack-code]: reports/phase4/thinking_probe/summary.json
+[stack-lcb]: reports/phase4/ext_bench/STACK_A2-LCBv6.json
+[stack-math]: reports/phase4/ext_bench/STACK_A2-MATH500.json
+[stack-aime]: reports/phase4/ext_bench/STACK_A2-AIME32K-gen.json
 [gemma]: https://arxiv.org/pdf/2607.02770#page=5
 [bolt]: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16#benchmarks
 [qwen]: https://huggingface.co/Qwen/Qwen3.5-4B#benchmark-results
